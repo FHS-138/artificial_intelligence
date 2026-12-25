@@ -1,0 +1,6607 @@
+{
+  "meta": {
+    "n": 300
+  },
+  "questions": [
+    {
+      "id": "T0001",
+      "question": "康夏轩的导师是谁？",
+      "start": "P076",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P002",
+      "gold_answer_name": "严文鸣",
+      "gold_path": [
+        {
+          "head": "P076",
+          "relation": "R02",
+          "tail": "P002"
+        }
+      ]
+    },
+    {
+      "id": "T0002",
+      "question": "韩浩妍的导师是谁？",
+      "start": "P186",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P105",
+      "gold_answer_name": "柳静飞",
+      "gold_path": [
+        {
+          "head": "P186",
+          "relation": "R02",
+          "tail": "P105"
+        }
+      ]
+    },
+    {
+      "id": "T0003",
+      "question": "元静桐的主研究领域是什么？",
+      "start": "P025",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T014",
+      "gold_answer_name": "语义推理",
+      "gold_path": [
+        {
+          "head": "P025",
+          "relation": "R03",
+          "tail": "T014"
+        }
+      ]
+    },
+    {
+      "id": "T0004",
+      "question": "北辰大学人工智能学院位于哪座城市？",
+      "start": "I002",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C002",
+      "gold_answer_name": "上海",
+      "gold_path": [
+        {
+          "head": "I002",
+          "relation": "R09",
+          "tail": "C002"
+        }
+      ]
+    },
+    {
+      "id": "T0005",
+      "question": "苏永豪的导师是谁？",
+      "start": "P142",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P050",
+      "gold_answer_name": "姜文桐",
+      "gold_path": [
+        {
+          "head": "P142",
+          "relation": "R02",
+          "tail": "P050"
+        }
+      ]
+    },
+    {
+      "id": "T0006",
+      "question": "论文《基于层次化建模的隐私计算推理框架》发表在哪个会议或期刊？",
+      "start": "A160",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V001",
+      "gold_answer_name": "AAAI",
+      "gold_path": [
+        {
+          "head": "A160",
+          "relation": "R07",
+          "tail": "V001"
+        }
+      ]
+    },
+    {
+      "id": "T0007",
+      "question": "卜秋宁的主研究领域是什么？",
+      "start": "P032",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T006",
+      "gold_answer_name": "信息检索",
+      "gold_path": [
+        {
+          "head": "P032",
+          "relation": "R03",
+          "tail": "T006"
+        }
+      ]
+    },
+    {
+      "id": "T0008",
+      "question": "沈夏阳的导师是谁？",
+      "start": "P119",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P002",
+      "gold_answer_name": "严文鸣",
+      "gold_path": [
+        {
+          "head": "P119",
+          "relation": "R02",
+          "tail": "P002"
+        }
+      ]
+    },
+    {
+      "id": "T0009",
+      "question": "孔夏然就职于哪所机构？",
+      "start": "P051",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I011",
+      "gold_answer_name": "云麓大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P051",
+          "relation": "R01",
+          "tail": "I011"
+        }
+      ]
+    },
+    {
+      "id": "T0010",
+      "question": "长庚大学人工智能学院位于哪座城市？",
+      "start": "I040",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C020",
+      "gold_answer_name": "哈尔滨",
+      "gold_path": [
+        {
+          "head": "I040",
+          "relation": "R09",
+          "tail": "C020"
+        }
+      ]
+    },
+    {
+      "id": "T0011",
+      "question": "东篱大学人工智能学院位于哪座城市？",
+      "start": "I032",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C012",
+      "gold_answer_name": "苏州",
+      "gold_path": [
+        {
+          "head": "I032",
+          "relation": "R09",
+          "tail": "C012"
+        }
+      ]
+    },
+    {
+      "id": "T0012",
+      "question": "喻夏源就职于哪所机构？",
+      "start": "P047",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I007",
+      "gold_answer_name": "西江大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P047",
+          "relation": "R01",
+          "tail": "I007"
+        }
+      ]
+    },
+    {
+      "id": "T0013",
+      "question": "金浩豪的导师是谁？",
+      "start": "P173",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P101",
+      "gold_answer_name": "李宇松",
+      "gold_path": [
+        {
+          "head": "P173",
+          "relation": "R02",
+          "tail": "P101"
+        }
+      ]
+    },
+    {
+      "id": "T0014",
+      "question": "论文《面向文本生成的多任务学习方法研究》发表在哪个会议或期刊？",
+      "start": "A203",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V006",
+      "gold_answer_name": "ACL",
+      "gold_path": [
+        {
+          "head": "A203",
+          "relation": "R07",
+          "tail": "V006"
+        }
+      ]
+    },
+    {
+      "id": "T0015",
+      "question": "南岭大学人工智能学院位于哪座城市？",
+      "start": "I004",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C004",
+      "gold_answer_name": "深圳",
+      "gold_path": [
+        {
+          "head": "I004",
+          "relation": "R09",
+          "tail": "C004"
+        }
+      ]
+    },
+    {
+      "id": "T0016",
+      "question": "于海竹的主研究领域是什么？",
+      "start": "P007",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T046",
+      "gold_answer_name": "自动驾驶",
+      "gold_path": [
+        {
+          "head": "P007",
+          "relation": "R03",
+          "tail": "T046"
+        }
+      ]
+    },
+    {
+      "id": "T0017",
+      "question": "东篱大学计算机学院位于哪座城市？",
+      "start": "I031",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C011",
+      "gold_answer_name": "重庆",
+      "gold_path": [
+        {
+          "head": "I031",
+          "relation": "R09",
+          "tail": "C011"
+        }
+      ]
+    },
+    {
+      "id": "T0018",
+      "question": "魏新伟就职于哪所机构？",
+      "start": "P188",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I028",
+      "gold_answer_name": "南屏大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P188",
+          "relation": "R01",
+          "tail": "I028"
+        }
+      ]
+    },
+    {
+      "id": "T0019",
+      "question": "喻夏源的主研究领域是什么？",
+      "start": "P047",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T038",
+      "gold_answer_name": "隐私计算",
+      "gold_path": [
+        {
+          "head": "P047",
+          "relation": "R03",
+          "tail": "T038"
+        }
+      ]
+    },
+    {
+      "id": "T0020",
+      "question": "穆永华的主研究领域是什么？",
+      "start": "P134",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T044",
+      "gold_answer_name": "具身智能",
+      "gold_path": [
+        {
+          "head": "P134",
+          "relation": "R03",
+          "tail": "T044"
+        }
+      ]
+    },
+    {
+      "id": "T0021",
+      "question": "柳静飞的导师是谁？",
+      "start": "P105",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P012",
+      "gold_answer_name": "伍梓健",
+      "gold_path": [
+        {
+          "head": "P105",
+          "relation": "R02",
+          "tail": "P012"
+        }
+      ]
+    },
+    {
+      "id": "T0022",
+      "question": "论文《基于多任务学习的强化学习推理框架》发表在哪个会议或期刊？",
+      "start": "A094",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V007",
+      "gold_answer_name": "EMNLP",
+      "gold_path": [
+        {
+          "head": "A094",
+          "relation": "R07",
+          "tail": "V007"
+        }
+      ]
+    },
+    {
+      "id": "T0023",
+      "question": "平思涵的主研究领域是什么？",
+      "start": "P073",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T002",
+      "gold_answer_name": "图神经网络",
+      "gold_path": [
+        {
+          "head": "P073",
+          "relation": "R03",
+          "tail": "T002"
+        }
+      ]
+    },
+    {
+      "id": "T0024",
+      "question": "谢俊辰的主研究领域是什么？",
+      "start": "P158",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T016",
+      "gold_answer_name": "机器翻译",
+      "gold_path": [
+        {
+          "head": "P158",
+          "relation": "R03",
+          "tail": "T016"
+        }
+      ]
+    },
+    {
+      "id": "T0025",
+      "question": "松江大学计算机学院位于哪座城市？",
+      "start": "I013",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C013",
+      "gold_answer_name": "青岛",
+      "gold_path": [
+        {
+          "head": "I013",
+          "relation": "R09",
+          "tail": "C013"
+        }
+      ]
+    },
+    {
+      "id": "T0026",
+      "question": "奚思慧的主研究领域是什么？",
+      "start": "P049",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T061",
+      "gold_answer_name": "视觉问答",
+      "gold_path": [
+        {
+          "head": "P049",
+          "relation": "R03",
+          "tail": "T061"
+        }
+      ]
+    },
+    {
+      "id": "T0027",
+      "question": "常可怡就职于哪所机构？",
+      "start": "P068",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I028",
+      "gold_answer_name": "南屏大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P068",
+          "relation": "R01",
+          "tail": "I028"
+        }
+      ]
+    },
+    {
+      "id": "T0028",
+      "question": "论文《面向区块链的强化学习方法研究》发表在哪个会议或期刊？",
+      "start": "A173",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V008",
+      "gold_answer_name": "NAACL",
+      "gold_path": [
+        {
+          "head": "A173",
+          "relation": "R07",
+          "tail": "V008"
+        }
+      ]
+    },
+    {
+      "id": "T0029",
+      "question": "王新鸣的导师是谁？",
+      "start": "P125",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P024",
+      "gold_answer_name": "元明飞",
+      "gold_path": [
+        {
+          "head": "P125",
+          "relation": "R02",
+          "tail": "P024"
+        }
+      ]
+    },
+    {
+      "id": "T0030",
+      "question": "中原科技大学人工智能学院位于哪座城市？",
+      "start": "I010",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C010",
+      "gold_answer_name": "天津",
+      "gold_path": [
+        {
+          "head": "I010",
+          "relation": "R09",
+          "tail": "C010"
+        }
+      ]
+    },
+    {
+      "id": "T0031",
+      "question": "青岚大学人工智能学院位于哪座城市？",
+      "start": "I018",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C018",
+      "gold_answer_name": "郑州",
+      "gold_path": [
+        {
+          "head": "I018",
+          "relation": "R09",
+          "tail": "C018"
+        }
+      ]
+    },
+    {
+      "id": "T0032",
+      "question": "雷建桐就职于哪所机构？",
+      "start": "P179",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I019",
+      "gold_answer_name": "云栖大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P179",
+          "relation": "R01",
+          "tail": "I019"
+        }
+      ]
+    },
+    {
+      "id": "T0033",
+      "question": "论文《面向目标检测的图对比学习方法研究》发表在哪个会议或期刊？",
+      "start": "A064",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V003",
+      "gold_answer_name": "NeurIPS",
+      "gold_path": [
+        {
+          "head": "A064",
+          "relation": "R07",
+          "tail": "V003"
+        }
+      ]
+    },
+    {
+      "id": "T0034",
+      "question": "云麓大学人工智能学院位于哪座城市？",
+      "start": "I012",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C012",
+      "gold_answer_name": "苏州",
+      "gold_path": [
+        {
+          "head": "I012",
+          "relation": "R09",
+          "tail": "C012"
+        }
+      ]
+    },
+    {
+      "id": "T0035",
+      "question": "金浩豪就职于哪所机构？",
+      "start": "P173",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I013",
+      "gold_answer_name": "松江大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P173",
+          "relation": "R01",
+          "tail": "I013"
+        }
+      ]
+    },
+    {
+      "id": "T0036",
+      "question": "贺晓兰就职于哪所机构？",
+      "start": "P162",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I002",
+      "gold_answer_name": "北辰大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P162",
+          "relation": "R01",
+          "tail": "I002"
+        }
+      ]
+    },
+    {
+      "id": "T0037",
+      "question": "卫雨华就职于哪所机构？",
+      "start": "P038",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I038",
+      "gold_answer_name": "栖霞大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P038",
+          "relation": "R01",
+          "tail": "I038"
+        }
+      ]
+    },
+    {
+      "id": "T0038",
+      "question": "论文《基于跨模态对齐的可解释人工智能推理框架》发表在哪个会议或期刊？",
+      "start": "A183",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V006",
+      "gold_answer_name": "ACL",
+      "gold_path": [
+        {
+          "head": "A183",
+          "relation": "R07",
+          "tail": "V006"
+        }
+      ]
+    },
+    {
+      "id": "T0039",
+      "question": "卜永妍的导师是谁？",
+      "start": "P031",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P019",
+      "gold_answer_name": "余静华",
+      "gold_path": [
+        {
+          "head": "P031",
+          "relation": "R02",
+          "tail": "P019"
+        }
+      ]
+    },
+    {
+      "id": "T0040",
+      "question": "论文《跨模态对齐在语音识别中的应用》发表在哪个会议或期刊？",
+      "start": "A070",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V002",
+      "gold_answer_name": "IJCAI",
+      "gold_path": [
+        {
+          "head": "A070",
+          "relation": "R07",
+          "tail": "V002"
+        }
+      ]
+    },
+    {
+      "id": "T0041",
+      "question": "曹雨鹏就职于哪所机构？",
+      "start": "P100",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I020",
+      "gold_answer_name": "云栖大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P100",
+          "relation": "R01",
+          "tail": "I020"
+        }
+      ]
+    },
+    {
+      "id": "T0042",
+      "question": "临川大学计算机学院位于哪座城市？",
+      "start": "I025",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C005",
+      "gold_answer_name": "杭州",
+      "gold_path": [
+        {
+          "head": "I025",
+          "relation": "R09",
+          "tail": "C005"
+        }
+      ]
+    },
+    {
+      "id": "T0043",
+      "question": "南屏大学人工智能学院位于哪座城市？",
+      "start": "I028",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C008",
+      "gold_answer_name": "成都",
+      "gold_path": [
+        {
+          "head": "I028",
+          "relation": "R09",
+          "tail": "C008"
+        }
+      ]
+    },
+    {
+      "id": "T0044",
+      "question": "康夏轩的主研究领域是什么？",
+      "start": "P076",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T057",
+      "gold_answer_name": "事件抽取",
+      "gold_path": [
+        {
+          "head": "P076",
+          "relation": "R03",
+          "tail": "T057"
+        }
+      ]
+    },
+    {
+      "id": "T0045",
+      "question": "任嘉平的主研究领域是什么？",
+      "start": "P010",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T022",
+      "gold_answer_name": "因果推理",
+      "gold_path": [
+        {
+          "head": "P010",
+          "relation": "R03",
+          "tail": "T022"
+        }
+      ]
+    },
+    {
+      "id": "T0046",
+      "question": "论文《基于图注意力机制的公平性推理框架》发表在哪个会议或期刊？",
+      "start": "A168",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V012",
+      "gold_answer_name": "WWW",
+      "gold_path": [
+        {
+          "head": "A168",
+          "relation": "R07",
+          "tail": "V012"
+        }
+      ]
+    },
+    {
+      "id": "T0047",
+      "question": "常可怡的主研究领域是什么？",
+      "start": "P068",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T027",
+      "gold_answer_name": "多智能体系统",
+      "gold_path": [
+        {
+          "head": "P068",
+          "relation": "R03",
+          "tail": "T027"
+        }
+      ]
+    },
+    {
+      "id": "T0048",
+      "question": "彭可辰就职于哪所机构？",
+      "start": "P082",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I002",
+      "gold_answer_name": "北辰大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P082",
+          "relation": "R01",
+          "tail": "I002"
+        }
+      ]
+    },
+    {
+      "id": "T0049",
+      "question": "论文《检索增强在三维重建中的应用》发表在哪个会议或期刊？",
+      "start": "A034",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V002",
+      "gold_answer_name": "IJCAI",
+      "gold_path": [
+        {
+          "head": "A034",
+          "relation": "R07",
+          "tail": "V002"
+        }
+      ]
+    },
+    {
+      "id": "T0050",
+      "question": "沧浪大学计算机学院位于哪座城市？",
+      "start": "I035",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C015",
+      "gold_answer_name": "厦门",
+      "gold_path": [
+        {
+          "head": "I035",
+          "relation": "R09",
+          "tail": "C015"
+        }
+      ]
+    },
+    {
+      "id": "T0051",
+      "question": "伍梓健就职于哪所机构？",
+      "start": "P012",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I012",
+      "gold_answer_name": "云麓大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P012",
+          "relation": "R01",
+          "tail": "I012"
+        }
+      ]
+    },
+    {
+      "id": "T0052",
+      "question": "论文《面向链接预测的小样本微调方法研究》发表在哪个会议或期刊？",
+      "start": "A055",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V018",
+      "gold_answer_name": "SDM",
+      "gold_path": [
+        {
+          "head": "A055",
+          "relation": "R07",
+          "tail": "V018"
+        }
+      ]
+    },
+    {
+      "id": "T0053",
+      "question": "安海桐就职于哪所机构？",
+      "start": "P057",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I017",
+      "gold_answer_name": "青岚大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P057",
+          "relation": "R01",
+          "tail": "I017"
+        }
+      ]
+    },
+    {
+      "id": "T0054",
+      "question": "昌海豪就职于哪所机构？",
+      "start": "P096",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I016",
+      "gold_answer_name": "雁回大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P096",
+          "relation": "R01",
+          "tail": "I016"
+        }
+      ]
+    },
+    {
+      "id": "T0055",
+      "question": "陶明健的导师是谁？",
+      "start": "P178",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P120",
+      "gold_answer_name": "滕梦怡",
+      "gold_path": [
+        {
+          "head": "P178",
+          "relation": "R02",
+          "tail": "P120"
+        }
+      ]
+    },
+    {
+      "id": "T0056",
+      "question": "穆晓鹤的主研究领域是什么？",
+      "start": "P133",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T073",
+      "gold_answer_name": "音乐生成",
+      "gold_path": [
+        {
+          "head": "P133",
+          "relation": "R03",
+          "tail": "T073"
+        }
+      ]
+    },
+    {
+      "id": "T0057",
+      "question": "曹雨鹏的主研究领域是什么？",
+      "start": "P100",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T047",
+      "gold_answer_name": "医疗人工智能",
+      "gold_path": [
+        {
+          "head": "P100",
+          "relation": "R03",
+          "tail": "T047"
+        }
+      ]
+    },
+    {
+      "id": "T0058",
+      "question": "南岭大学计算机学院位于哪座城市？",
+      "start": "I003",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C003",
+      "gold_answer_name": "广州",
+      "gold_path": [
+        {
+          "head": "I003",
+          "relation": "R09",
+          "tail": "C003"
+        }
+      ]
+    },
+    {
+      "id": "T0059",
+      "question": "论文《基于图对比学习的序列标注推理框架》发表在哪个会议或期刊？",
+      "start": "A281",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V003",
+      "gold_answer_name": "NeurIPS",
+      "gold_path": [
+        {
+          "head": "A281",
+          "relation": "R07",
+          "tail": "V003"
+        }
+      ]
+    },
+    {
+      "id": "T0060",
+      "question": "黄佳辰就职于哪所机构？",
+      "start": "P196",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I036",
+      "gold_answer_name": "沧浪大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P196",
+          "relation": "R01",
+          "tail": "I036"
+        }
+      ]
+    },
+    {
+      "id": "T0061",
+      "question": "卫梦涵的导师是谁？",
+      "start": "P037",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P003",
+      "gold_answer_name": "严春鸣",
+      "gold_path": [
+        {
+          "head": "P037",
+          "relation": "R02",
+          "tail": "P003"
+        }
+      ]
+    },
+    {
+      "id": "T0062",
+      "question": "论文《面向形式化验证的小样本微调方法研究》发表在哪个会议或期刊？",
+      "start": "A051",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V018",
+      "gold_answer_name": "SDM",
+      "gold_path": [
+        {
+          "head": "A051",
+          "relation": "R07",
+          "tail": "V018"
+        }
+      ]
+    },
+    {
+      "id": "T0063",
+      "question": "鲍志远就职于哪所机构？",
+      "start": "P195",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I035",
+      "gold_answer_name": "沧浪大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P195",
+          "relation": "R01",
+          "tail": "I035"
+        }
+      ]
+    },
+    {
+      "id": "T0064",
+      "question": "戚永康就职于哪所机构？",
+      "start": "P086",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I006",
+      "gold_answer_name": "东海理工大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P086",
+          "relation": "R01",
+          "tail": "I006"
+        }
+      ]
+    },
+    {
+      "id": "T0065",
+      "question": "余夏杰就职于哪所机构？",
+      "start": "P016",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I016",
+      "gold_answer_name": "雁回大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P016",
+          "relation": "R01",
+          "tail": "I016"
+        }
+      ]
+    },
+    {
+      "id": "T0066",
+      "question": "潘建豪就职于哪所机构？",
+      "start": "P122",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I002",
+      "gold_answer_name": "北辰大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P122",
+          "relation": "R01",
+          "tail": "I002"
+        }
+      ]
+    },
+    {
+      "id": "T0067",
+      "question": "常雨然就职于哪所机构？",
+      "start": "P070",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I030",
+      "gold_answer_name": "北溟大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P070",
+          "relation": "R01",
+          "tail": "I030"
+        }
+      ]
+    },
+    {
+      "id": "T0068",
+      "question": "汤一飞就职于哪所机构？",
+      "start": "P114",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I034",
+      "gold_answer_name": "西洲大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P114",
+          "relation": "R01",
+          "tail": "I034"
+        }
+      ]
+    },
+    {
+      "id": "T0069",
+      "question": "西江大学人工智能学院位于哪座城市？",
+      "start": "I008",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C008",
+      "gold_answer_name": "成都",
+      "gold_path": [
+        {
+          "head": "I008",
+          "relation": "R09",
+          "tail": "C008"
+        }
+      ]
+    },
+    {
+      "id": "T0070",
+      "question": "论文《基于因果推断的事件抽取推理框架》发表在哪个会议或期刊？",
+      "start": "A214",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V011",
+      "gold_answer_name": "KDD",
+      "gold_path": [
+        {
+          "head": "A214",
+          "relation": "R07",
+          "tail": "V011"
+        }
+      ]
+    },
+    {
+      "id": "T0071",
+      "question": "秦明强的主研究领域是什么？",
+      "start": "P130",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T028",
+      "gold_answer_name": "元学习",
+      "gold_path": [
+        {
+          "head": "P130",
+          "relation": "R03",
+          "tail": "T028"
+        }
+      ]
+    },
+    {
+      "id": "T0072",
+      "question": "论文《基于小样本微调的推荐系统推理框架》发表在哪个会议或期刊？",
+      "start": "A006",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V016",
+      "gold_answer_name": "CIKM",
+      "gold_path": [
+        {
+          "head": "A006",
+          "relation": "R07",
+          "tail": "V016"
+        }
+      ]
+    },
+    {
+      "id": "T0073",
+      "question": "论文《神经符号融合在强化学习中的应用》发表在哪个会议或期刊？",
+      "start": "A001",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V011",
+      "gold_answer_name": "KDD",
+      "gold_path": [
+        {
+          "head": "A001",
+          "relation": "R07",
+          "tail": "V011"
+        }
+      ]
+    },
+    {
+      "id": "T0074",
+      "question": "沈夏阳就职于哪所机构？",
+      "start": "P119",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I039",
+      "gold_answer_name": "长庚大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P119",
+          "relation": "R01",
+          "tail": "I039"
+        }
+      ]
+    },
+    {
+      "id": "T0075",
+      "question": "齐静敏就职于哪所机构？",
+      "start": "P200",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I040",
+      "gold_answer_name": "长庚大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P200",
+          "relation": "R01",
+          "tail": "I040"
+        }
+      ]
+    },
+    {
+      "id": "T0076",
+      "question": "尤俊飞就职于哪所机构？",
+      "start": "P059",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I019",
+      "gold_answer_name": "云栖大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P059",
+          "relation": "R01",
+          "tail": "I019"
+        }
+      ]
+    },
+    {
+      "id": "T0077",
+      "question": "卜秋宁就职于哪所机构？",
+      "start": "P032",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I032",
+      "gold_answer_name": "东篱大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P032",
+          "relation": "R01",
+          "tail": "I032"
+        }
+      ]
+    },
+    {
+      "id": "T0078",
+      "question": "论文《融合层次化建模的区块链模型》发表在哪个会议或期刊？",
+      "start": "A231",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V002",
+      "gold_answer_name": "IJCAI",
+      "gold_path": [
+        {
+          "head": "A231",
+          "relation": "R07",
+          "tail": "V002"
+        }
+      ]
+    },
+    {
+      "id": "T0079",
+      "question": "云栖大学人工智能学院位于哪座城市？",
+      "start": "I020",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C020",
+      "gold_answer_name": "哈尔滨",
+      "gold_path": [
+        {
+          "head": "I020",
+          "relation": "R09",
+          "tail": "C020"
+        }
+      ]
+    },
+    {
+      "id": "T0080",
+      "question": "范海琪的主研究领域是什么？",
+      "start": "P145",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T021",
+      "gold_answer_name": "图表示学习",
+      "gold_path": [
+        {
+          "head": "P145",
+          "relation": "R03",
+          "tail": "T021"
+        }
+      ]
+    },
+    {
+      "id": "T0081",
+      "question": "东海理工大学计算机学院位于哪座城市？",
+      "start": "I005",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C005",
+      "gold_answer_name": "杭州",
+      "gold_path": [
+        {
+          "head": "I005",
+          "relation": "R09",
+          "tail": "C005"
+        }
+      ]
+    },
+    {
+      "id": "T0082",
+      "question": "南屏大学计算机学院位于哪座城市？",
+      "start": "I027",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C007",
+      "gold_answer_name": "武汉",
+      "gold_path": [
+        {
+          "head": "I027",
+          "relation": "R09",
+          "tail": "C007"
+        }
+      ]
+    },
+    {
+      "id": "T0083",
+      "question": "彭雨强就职于哪所机构？",
+      "start": "P084",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I004",
+      "gold_answer_name": "南岭大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P084",
+          "relation": "R01",
+          "tail": "I004"
+        }
+      ]
+    },
+    {
+      "id": "T0084",
+      "question": "望江大学计算机学院位于哪座城市？",
+      "start": "I023",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C003",
+      "gold_answer_name": "广州",
+      "gold_path": [
+        {
+          "head": "I023",
+          "relation": "R09",
+          "tail": "C003"
+        }
+      ]
+    },
+    {
+      "id": "T0085",
+      "question": "卞晓远就职于哪所机构？",
+      "start": "P035",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I035",
+      "gold_answer_name": "沧浪大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P035",
+          "relation": "R01",
+          "tail": "I035"
+        }
+      ]
+    },
+    {
+      "id": "T0086",
+      "question": "平海妍的主研究领域是什么？",
+      "start": "P075",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T072",
+      "gold_answer_name": "声纹识别",
+      "gold_path": [
+        {
+          "head": "P075",
+          "relation": "R03",
+          "tail": "T072"
+        }
+      ]
+    },
+    {
+      "id": "T0087",
+      "question": "岑梦柏的导师是谁？",
+      "start": "P066",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P004",
+      "gold_answer_name": "乐晓华",
+      "gold_path": [
+        {
+          "head": "P066",
+          "relation": "R02",
+          "tail": "P004"
+        }
+      ]
+    },
+    {
+      "id": "T0088",
+      "question": "余静华就职于哪所机构？",
+      "start": "P019",
+      "hop": 1,
+      "template": "t1_person_inst",
+      "answer_type": "institution",
+      "gold_answer": "I019",
+      "gold_answer_name": "云栖大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P019",
+          "relation": "R01",
+          "tail": "I019"
+        }
+      ]
+    },
+    {
+      "id": "T0089",
+      "question": "雁回大学人工智能学院位于哪座城市？",
+      "start": "I016",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C016",
+      "gold_answer_name": "长沙",
+      "gold_path": [
+        {
+          "head": "I016",
+          "relation": "R09",
+          "tail": "C016"
+        }
+      ]
+    },
+    {
+      "id": "T0090",
+      "question": "乐晓华的主研究领域是什么？",
+      "start": "P004",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T008",
+      "gold_answer_name": "机器学习",
+      "gold_path": [
+        {
+          "head": "P004",
+          "relation": "R03",
+          "tail": "T008"
+        }
+      ]
+    },
+    {
+      "id": "T0091",
+      "question": "韩佳柏的主研究领域是什么？",
+      "start": "P183",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T063",
+      "gold_answer_name": "视频理解",
+      "gold_path": [
+        {
+          "head": "P183",
+          "relation": "R03",
+          "tail": "T063"
+        }
+      ]
+    },
+    {
+      "id": "T0092",
+      "question": "西洲大学人工智能学院位于哪座城市？",
+      "start": "I034",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C014",
+      "gold_answer_name": "大连",
+      "gold_path": [
+        {
+          "head": "I034",
+          "relation": "R09",
+          "tail": "C014"
+        }
+      ]
+    },
+    {
+      "id": "T0093",
+      "question": "苏春梅的导师是谁？",
+      "start": "P141",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P034",
+      "gold_answer_name": "卞子瑶",
+      "gold_path": [
+        {
+          "head": "P141",
+          "relation": "R02",
+          "tail": "P034"
+        }
+      ]
+    },
+    {
+      "id": "T0094",
+      "question": "韦明欣的导师是谁？",
+      "start": "P181",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P033",
+      "gold_answer_name": "卞一康",
+      "gold_path": [
+        {
+          "head": "P181",
+          "relation": "R02",
+          "tail": "P033"
+        }
+      ]
+    },
+    {
+      "id": "T0095",
+      "question": "东海理工大学人工智能学院位于哪座城市？",
+      "start": "I006",
+      "hop": 1,
+      "template": "t1_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C006",
+      "gold_answer_name": "南京",
+      "gold_path": [
+        {
+          "head": "I006",
+          "relation": "R09",
+          "tail": "C006"
+        }
+      ]
+    },
+    {
+      "id": "T0096",
+      "question": "水俊慧的导师是谁？",
+      "start": "P111",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P016",
+      "gold_answer_name": "余夏杰",
+      "gold_path": [
+        {
+          "head": "P111",
+          "relation": "R02",
+          "tail": "P016"
+        }
+      ]
+    },
+    {
+      "id": "T0097",
+      "question": "姜文桐的导师是谁？",
+      "start": "P050",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P012",
+      "gold_answer_name": "伍梓健",
+      "gold_path": [
+        {
+          "head": "P050",
+          "relation": "R02",
+          "tail": "P012"
+        }
+      ]
+    },
+    {
+      "id": "T0098",
+      "question": "赵秋健的导师是谁？",
+      "start": "P165",
+      "hop": 1,
+      "template": "t1_person_advisor",
+      "answer_type": "person",
+      "gold_answer": "P069",
+      "gold_answer_name": "常晓飞",
+      "gold_path": [
+        {
+          "head": "P165",
+          "relation": "R02",
+          "tail": "P069"
+        }
+      ]
+    },
+    {
+      "id": "T0099",
+      "question": "萧雨竹的主研究领域是什么？",
+      "start": "P146",
+      "hop": 1,
+      "template": "t1_person_topic",
+      "answer_type": "topic",
+      "gold_answer": "T011",
+      "gold_answer_name": "联邦学习",
+      "gold_path": [
+        {
+          "head": "P146",
+          "relation": "R03",
+          "tail": "T011"
+        }
+      ]
+    },
+    {
+      "id": "T0100",
+      "question": "论文《融合规则增强的智能体模型》发表在哪个会议或期刊？",
+      "start": "A101",
+      "hop": 1,
+      "template": "t1_paper_venue",
+      "answer_type": "venue",
+      "gold_answer": "V009",
+      "gold_answer_name": "COLING",
+      "gold_path": [
+        {
+          "head": "A101",
+          "relation": "R07",
+          "tail": "V009"
+        }
+      ]
+    },
+    {
+      "id": "T0101",
+      "question": "葛春瑶的导师的主研究领域是什么？",
+      "start": "P147",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T002",
+      "gold_answer_name": "图神经网络",
+      "gold_path": [
+        {
+          "head": "P147",
+          "relation": "R02",
+          "tail": "P045"
+        },
+        {
+          "head": "P045",
+          "relation": "R03",
+          "tail": "T002"
+        }
+      ]
+    },
+    {
+      "id": "T0102",
+      "question": "论文《基于持续学习的推荐系统推理框架》的第一作者就职于哪所机构？",
+      "start": "A093",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I020",
+      "gold_answer_name": "云栖大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A093",
+          "relation": "R05",
+          "tail": "P180"
+        },
+        {
+          "head": "P180",
+          "relation": "R01",
+          "tail": "I020"
+        }
+      ]
+    },
+    {
+      "id": "T0103",
+      "question": "卫雨怡所在机构位于哪座城市？",
+      "start": "P039",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C019",
+      "gold_answer_name": "昆明",
+      "gold_path": [
+        {
+          "head": "P039",
+          "relation": "R01",
+          "tail": "I039"
+        },
+        {
+          "head": "I039",
+          "relation": "R09",
+          "tail": "C019"
+        }
+      ]
+    },
+    {
+      "id": "T0104",
+      "question": "时雨源所在机构位于哪座城市？",
+      "start": "P091",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C011",
+      "gold_answer_name": "重庆",
+      "gold_path": [
+        {
+          "head": "P091",
+          "relation": "R01",
+          "tail": "I011"
+        },
+        {
+          "head": "I011",
+          "relation": "R09",
+          "tail": "C011"
+        }
+      ]
+    },
+    {
+      "id": "T0105",
+      "question": "论文《面向智能体的因果推断方法研究》的第一作者就职于哪所机构？",
+      "start": "A112",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I009",
+      "gold_answer_name": "中原科技大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A112",
+          "relation": "R05",
+          "tail": "P129"
+        },
+        {
+          "head": "P129",
+          "relation": "R01",
+          "tail": "I009"
+        }
+      ]
+    },
+    {
+      "id": "T0106",
+      "question": "论文《融合强化学习的物联网模型》的第一作者就职于哪所机构？",
+      "start": "A106",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I025",
+      "gold_answer_name": "临川大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A106",
+          "relation": "R05",
+          "tail": "P065"
+        },
+        {
+          "head": "P065",
+          "relation": "R01",
+          "tail": "I025"
+        }
+      ]
+    },
+    {
+      "id": "T0107",
+      "question": "尤晓平所在机构位于哪座城市？",
+      "start": "P061",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C001",
+      "gold_answer_name": "北京",
+      "gold_path": [
+        {
+          "head": "P061",
+          "relation": "R01",
+          "tail": "I021"
+        },
+        {
+          "head": "I021",
+          "relation": "R09",
+          "tail": "C001"
+        }
+      ]
+    },
+    {
+      "id": "T0108",
+      "question": "论文《基于持续学习的对比学习推理框架》的第一作者就职于哪所机构？",
+      "start": "A202",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I030",
+      "gold_answer_name": "北溟大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A202",
+          "relation": "R05",
+          "tail": "P030"
+        },
+        {
+          "head": "P030",
+          "relation": "R01",
+          "tail": "I030"
+        }
+      ]
+    },
+    {
+      "id": "T0109",
+      "question": "元明飞的导师就职于哪所机构？",
+      "start": "P024",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I017",
+      "gold_answer_name": "青岚大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P024",
+          "relation": "R02",
+          "tail": "P017"
+        },
+        {
+          "head": "P017",
+          "relation": "R01",
+          "tail": "I017"
+        }
+      ]
+    },
+    {
+      "id": "T0110",
+      "question": "论文《基于规则增强的强化学习推理框架》的第一作者的主研究领域是什么？",
+      "start": "A076",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T012",
+      "gold_answer_name": "可解释人工智能",
+      "gold_path": [
+        {
+          "head": "A076",
+          "relation": "R05",
+          "tail": "P058"
+        },
+        {
+          "head": "P058",
+          "relation": "R03",
+          "tail": "T012"
+        }
+      ]
+    },
+    {
+      "id": "T0111",
+      "question": "廉俊琪的导师就职于哪所机构？",
+      "start": "P077",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I007",
+      "gold_answer_name": "西江大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P077",
+          "relation": "R02",
+          "tail": "P007"
+        },
+        {
+          "head": "P007",
+          "relation": "R01",
+          "tail": "I007"
+        }
+      ]
+    },
+    {
+      "id": "T0112",
+      "question": "汤诗平的导师的主研究领域是什么？",
+      "start": "P118",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T017",
+      "gold_answer_name": "推荐系统",
+      "gold_path": [
+        {
+          "head": "P118",
+          "relation": "R02",
+          "tail": "P019"
+        },
+        {
+          "head": "P019",
+          "relation": "R03",
+          "tail": "T017"
+        }
+      ]
+    },
+    {
+      "id": "T0113",
+      "question": "论文《面向语义分割的知识蒸馏方法研究》的第一作者就职于哪所机构？",
+      "start": "A056",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I003",
+      "gold_answer_name": "南岭大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A056",
+          "relation": "R05",
+          "tail": "P083"
+        },
+        {
+          "head": "P083",
+          "relation": "R01",
+          "tail": "I003"
+        }
+      ]
+    },
+    {
+      "id": "T0114",
+      "question": "苏佳鸣所在机构位于哪座城市？",
+      "start": "P140",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C020",
+      "gold_answer_name": "哈尔滨",
+      "gold_path": [
+        {
+          "head": "P140",
+          "relation": "R01",
+          "tail": "I020"
+        },
+        {
+          "head": "I020",
+          "relation": "R09",
+          "tail": "C020"
+        }
+      ]
+    },
+    {
+      "id": "T0115",
+      "question": "韦子妍的导师就职于哪所机构？",
+      "start": "P180",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I016",
+      "gold_answer_name": "雁回大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P180",
+          "relation": "R02",
+          "tail": "P096"
+        },
+        {
+          "head": "P096",
+          "relation": "R01",
+          "tail": "I016"
+        }
+      ]
+    },
+    {
+      "id": "T0116",
+      "question": "卜永妍的导师就职于哪所机构？",
+      "start": "P031",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I019",
+      "gold_answer_name": "云栖大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P031",
+          "relation": "R02",
+          "tail": "P019"
+        },
+        {
+          "head": "P019",
+          "relation": "R01",
+          "tail": "I019"
+        }
+      ]
+    },
+    {
+      "id": "T0117",
+      "question": "论文《基于检索增强的语义推理推理框架》的第一作者就职于哪所机构？",
+      "start": "A105",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I040",
+      "gold_answer_name": "长庚大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A105",
+          "relation": "R05",
+          "tail": "P120"
+        },
+        {
+          "head": "P120",
+          "relation": "R01",
+          "tail": "I040"
+        }
+      ]
+    },
+    {
+      "id": "T0118",
+      "question": "于欣然所在机构位于哪座城市？",
+      "start": "P006",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C006",
+      "gold_answer_name": "南京",
+      "gold_path": [
+        {
+          "head": "P006",
+          "relation": "R01",
+          "tail": "I006"
+        },
+        {
+          "head": "I006",
+          "relation": "R09",
+          "tail": "C006"
+        }
+      ]
+    },
+    {
+      "id": "T0119",
+      "question": "彭欣琪所在机构位于哪座城市？",
+      "start": "P083",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C003",
+      "gold_answer_name": "广州",
+      "gold_path": [
+        {
+          "head": "P083",
+          "relation": "R01",
+          "tail": "I003"
+        },
+        {
+          "head": "I003",
+          "relation": "R09",
+          "tail": "C003"
+        }
+      ]
+    },
+    {
+      "id": "T0120",
+      "question": "邬一伟的导师的主研究领域是什么？",
+      "start": "P166",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T023",
+      "gold_answer_name": "神经符号计算",
+      "gold_path": [
+        {
+          "head": "P166",
+          "relation": "R02",
+          "tail": "P119"
+        },
+        {
+          "head": "P119",
+          "relation": "R03",
+          "tail": "T023"
+        }
+      ]
+    },
+    {
+      "id": "T0121",
+      "question": "论文《面向联邦学习的持续学习方法研究》的第一作者就职于哪所机构？",
+      "start": "A252",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I008",
+      "gold_answer_name": "西江大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A252",
+          "relation": "R05",
+          "tail": "P008"
+        },
+        {
+          "head": "P008",
+          "relation": "R01",
+          "tail": "I008"
+        }
+      ]
+    },
+    {
+      "id": "T0122",
+      "question": "论文《面向代码生成的神经符号融合方法研究》的第一作者就职于哪所机构？",
+      "start": "A207",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I038",
+      "gold_answer_name": "栖霞大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A207",
+          "relation": "R05",
+          "tail": "P118"
+        },
+        {
+          "head": "P118",
+          "relation": "R01",
+          "tail": "I038"
+        }
+      ]
+    },
+    {
+      "id": "T0123",
+      "question": "论文《基于跨模态对齐的可解释人工智能推理框架》的第一作者就职于哪所机构？",
+      "start": "A183",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I002",
+      "gold_answer_name": "北辰大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A183",
+          "relation": "R05",
+          "tail": "P082"
+        },
+        {
+          "head": "P082",
+          "relation": "R01",
+          "tail": "I002"
+        }
+      ]
+    },
+    {
+      "id": "T0124",
+      "question": "喻夏源所在机构位于哪座城市？",
+      "start": "P047",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C007",
+      "gold_answer_name": "武汉",
+      "gold_path": [
+        {
+          "head": "P047",
+          "relation": "R01",
+          "tail": "I007"
+        },
+        {
+          "head": "I007",
+          "relation": "R09",
+          "tail": "C007"
+        }
+      ]
+    },
+    {
+      "id": "T0125",
+      "question": "昌梦桐的导师的主研究领域是什么？",
+      "start": "P095",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T017",
+      "gold_answer_name": "推荐系统",
+      "gold_path": [
+        {
+          "head": "P095",
+          "relation": "R02",
+          "tail": "P019"
+        },
+        {
+          "head": "P019",
+          "relation": "R03",
+          "tail": "T017"
+        }
+      ]
+    },
+    {
+      "id": "T0126",
+      "question": "韩浩妍的导师的主研究领域是什么？",
+      "start": "P186",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T031",
+      "gold_answer_name": "对比学习",
+      "gold_path": [
+        {
+          "head": "P186",
+          "relation": "R02",
+          "tail": "P105"
+        },
+        {
+          "head": "P105",
+          "relation": "R03",
+          "tail": "T031"
+        }
+      ]
+    },
+    {
+      "id": "T0127",
+      "question": "论文《强化学习在机器人学习中的应用》的第一作者的主研究领域是什么？",
+      "start": "A129",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T025",
+      "gold_answer_name": "边缘智能",
+      "gold_path": [
+        {
+          "head": "A129",
+          "relation": "R05",
+          "tail": "P090"
+        },
+        {
+          "head": "P090",
+          "relation": "R03",
+          "tail": "T025"
+        }
+      ]
+    },
+    {
+      "id": "T0128",
+      "question": "邬静敏的导师的主研究领域是什么？",
+      "start": "P168",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T006",
+      "gold_answer_name": "信息检索",
+      "gold_path": [
+        {
+          "head": "P168",
+          "relation": "R02",
+          "tail": "P066"
+        },
+        {
+          "head": "P066",
+          "relation": "R03",
+          "tail": "T006"
+        }
+      ]
+    },
+    {
+      "id": "T0129",
+      "question": "金文妍所在机构位于哪座城市？",
+      "start": "P172",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C012",
+      "gold_answer_name": "苏州",
+      "gold_path": [
+        {
+          "head": "P172",
+          "relation": "R01",
+          "tail": "I012"
+        },
+        {
+          "head": "I012",
+          "relation": "R09",
+          "tail": "C012"
+        }
+      ]
+    },
+    {
+      "id": "T0130",
+      "question": "毕俊军的导师就职于哪所机构？",
+      "start": "P107",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I002",
+      "gold_answer_name": "北辰大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P107",
+          "relation": "R02",
+          "tail": "P002"
+        },
+        {
+          "head": "P002",
+          "relation": "R01",
+          "tail": "I002"
+        }
+      ]
+    },
+    {
+      "id": "T0131",
+      "question": "卞子瑶的导师就职于哪所机构？",
+      "start": "P034",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I006",
+      "gold_answer_name": "东海理工大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P034",
+          "relation": "R02",
+          "tail": "P006"
+        },
+        {
+          "head": "P006",
+          "relation": "R01",
+          "tail": "I006"
+        }
+      ]
+    },
+    {
+      "id": "T0132",
+      "question": "卞子瑶的导师的主研究领域是什么？",
+      "start": "P034",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T015",
+      "gold_answer_name": "对话系统",
+      "gold_path": [
+        {
+          "head": "P034",
+          "relation": "R02",
+          "tail": "P006"
+        },
+        {
+          "head": "P006",
+          "relation": "R03",
+          "tail": "T015"
+        }
+      ]
+    },
+    {
+      "id": "T0133",
+      "question": "卫雨远的导师就职于哪所机构？",
+      "start": "P040",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I020",
+      "gold_answer_name": "云栖大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P040",
+          "relation": "R02",
+          "tail": "P020"
+        },
+        {
+          "head": "P020",
+          "relation": "R01",
+          "tail": "I020"
+        }
+      ]
+    },
+    {
+      "id": "T0134",
+      "question": "元静桐所在机构位于哪座城市？",
+      "start": "P025",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C005",
+      "gold_answer_name": "杭州",
+      "gold_path": [
+        {
+          "head": "P025",
+          "relation": "R01",
+          "tail": "I025"
+        },
+        {
+          "head": "I025",
+          "relation": "R09",
+          "tail": "C005"
+        }
+      ]
+    },
+    {
+      "id": "T0135",
+      "question": "时雨源的导师的主研究领域是什么？",
+      "start": "P091",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T067",
+      "gold_answer_name": "三维重建",
+      "gold_path": [
+        {
+          "head": "P091",
+          "relation": "R02",
+          "tail": "P002"
+        },
+        {
+          "head": "P002",
+          "relation": "R03",
+          "tail": "T067"
+        }
+      ]
+    },
+    {
+      "id": "T0136",
+      "question": "范欣平的导师的主研究领域是什么？",
+      "start": "P144",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T063",
+      "gold_answer_name": "视频理解",
+      "gold_path": [
+        {
+          "head": "P144",
+          "relation": "R02",
+          "tail": "P086"
+        },
+        {
+          "head": "P086",
+          "relation": "R03",
+          "tail": "T063"
+        }
+      ]
+    },
+    {
+      "id": "T0137",
+      "question": "韩佳鹏的导师的主研究领域是什么？",
+      "start": "P184",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T054",
+      "gold_answer_name": "链接预测",
+      "gold_path": [
+        {
+          "head": "P184",
+          "relation": "R02",
+          "tail": "P064"
+        },
+        {
+          "head": "P064",
+          "relation": "R03",
+          "tail": "T054"
+        }
+      ]
+    },
+    {
+      "id": "T0138",
+      "question": "元一柏的导师就职于哪所机构？",
+      "start": "P022",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I016",
+      "gold_answer_name": "雁回大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P022",
+          "relation": "R02",
+          "tail": "P016"
+        },
+        {
+          "head": "P016",
+          "relation": "R01",
+          "tail": "I016"
+        }
+      ]
+    },
+    {
+      "id": "T0139",
+      "question": "余夏杰所在机构位于哪座城市？",
+      "start": "P016",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C016",
+      "gold_answer_name": "长沙",
+      "gold_path": [
+        {
+          "head": "P016",
+          "relation": "R01",
+          "tail": "I016"
+        },
+        {
+          "head": "I016",
+          "relation": "R09",
+          "tail": "C016"
+        }
+      ]
+    },
+    {
+      "id": "T0140",
+      "question": "孔夏然的导师就职于哪所机构？",
+      "start": "P051",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I017",
+      "gold_answer_name": "青岚大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P051",
+          "relation": "R02",
+          "tail": "P017"
+        },
+        {
+          "head": "P017",
+          "relation": "R01",
+          "tail": "I017"
+        }
+      ]
+    },
+    {
+      "id": "T0141",
+      "question": "论文《多任务学习在自动驾驶中的应用》的第一作者的主研究领域是什么？",
+      "start": "A201",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T075",
+      "gold_answer_name": "程序修复",
+      "gold_path": [
+        {
+          "head": "A201",
+          "relation": "R05",
+          "tail": "P144"
+        },
+        {
+          "head": "P144",
+          "relation": "R03",
+          "tail": "T075"
+        }
+      ]
+    },
+    {
+      "id": "T0142",
+      "question": "戚建敏的导师的主研究领域是什么？",
+      "start": "P085",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T050",
+      "gold_answer_name": "计算社会科学",
+      "gold_path": [
+        {
+          "head": "P085",
+          "relation": "R02",
+          "tail": "P008"
+        },
+        {
+          "head": "P008",
+          "relation": "R03",
+          "tail": "T050"
+        }
+      ]
+    },
+    {
+      "id": "T0143",
+      "question": "安海桐的导师就职于哪所机构？",
+      "start": "P057",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I013",
+      "gold_answer_name": "松江大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P057",
+          "relation": "R02",
+          "tail": "P013"
+        },
+        {
+          "head": "P013",
+          "relation": "R01",
+          "tail": "I013"
+        }
+      ]
+    },
+    {
+      "id": "T0144",
+      "question": "论文《基于神经符号融合的教育人工智能推理框架》的第一作者就职于哪所机构？",
+      "start": "A181",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I037",
+      "gold_answer_name": "栖霞大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A181",
+          "relation": "R05",
+          "tail": "P157"
+        },
+        {
+          "head": "P157",
+          "relation": "R01",
+          "tail": "I037"
+        }
+      ]
+    },
+    {
+      "id": "T0145",
+      "question": "论文《融合层次化建模的区块链模型》的第一作者的主研究领域是什么？",
+      "start": "A231",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T078",
+      "gold_answer_name": "区块链",
+      "gold_path": [
+        {
+          "head": "A231",
+          "relation": "R05",
+          "tail": "P132"
+        },
+        {
+          "head": "P132",
+          "relation": "R03",
+          "tail": "T078"
+        }
+      ]
+    },
+    {
+      "id": "T0146",
+      "question": "任嘉平所在机构位于哪座城市？",
+      "start": "P010",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C010",
+      "gold_answer_name": "天津",
+      "gold_path": [
+        {
+          "head": "P010",
+          "relation": "R01",
+          "tail": "I010"
+        },
+        {
+          "head": "I010",
+          "relation": "R09",
+          "tail": "C010"
+        }
+      ]
+    },
+    {
+      "id": "T0147",
+      "question": "蒋静鹏的导师就职于哪所机构？",
+      "start": "P150",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I003",
+      "gold_answer_name": "南岭大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P150",
+          "relation": "R02",
+          "tail": "P083"
+        },
+        {
+          "head": "P083",
+          "relation": "R01",
+          "tail": "I003"
+        }
+      ]
+    },
+    {
+      "id": "T0148",
+      "question": "论文《融合知识蒸馏的因果推理模型》的第一作者的主研究领域是什么？",
+      "start": "A295",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T033",
+      "gold_answer_name": "扩散模型",
+      "gold_path": [
+        {
+          "head": "A295",
+          "relation": "R05",
+          "tail": "P029"
+        },
+        {
+          "head": "P029",
+          "relation": "R03",
+          "tail": "T033"
+        }
+      ]
+    },
+    {
+      "id": "T0149",
+      "question": "论文《融合跨模态对齐的机器阅读模型》的第一作者的主研究领域是什么？",
+      "start": "A286",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T055",
+      "gold_answer_name": "实体对齐",
+      "gold_path": [
+        {
+          "head": "A286",
+          "relation": "R05",
+          "tail": "P116"
+        },
+        {
+          "head": "P116",
+          "relation": "R03",
+          "tail": "T055"
+        }
+      ]
+    },
+    {
+      "id": "T0150",
+      "question": "论文《基于持续学习的模型压缩推理框架》的第一作者就职于哪所机构？",
+      "start": "A285",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I021",
+      "gold_answer_name": "星海理工大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A285",
+          "relation": "R05",
+          "tail": "P061"
+        },
+        {
+          "head": "P061",
+          "relation": "R01",
+          "tail": "I021"
+        }
+      ]
+    },
+    {
+      "id": "T0151",
+      "question": "葛诗军的导师的主研究领域是什么？",
+      "start": "P148",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T073",
+      "gold_answer_name": "音乐生成",
+      "gold_path": [
+        {
+          "head": "P148",
+          "relation": "R02",
+          "tail": "P072"
+        },
+        {
+          "head": "P072",
+          "relation": "R03",
+          "tail": "T073"
+        }
+      ]
+    },
+    {
+      "id": "T0152",
+      "question": "张海康的导师就职于哪所机构？",
+      "start": "P081",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I017",
+      "gold_answer_name": "青岚大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P081",
+          "relation": "R02",
+          "tail": "P017"
+        },
+        {
+          "head": "P017",
+          "relation": "R01",
+          "tail": "I017"
+        }
+      ]
+    },
+    {
+      "id": "T0153",
+      "question": "齐嘉妍所在机构位于哪座城市？",
+      "start": "P197",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C017",
+      "gold_answer_name": "合肥",
+      "gold_path": [
+        {
+          "head": "P197",
+          "relation": "R01",
+          "tail": "I037"
+        },
+        {
+          "head": "I037",
+          "relation": "R09",
+          "tail": "C017"
+        }
+      ]
+    },
+    {
+      "id": "T0154",
+      "question": "云雨然所在机构位于哪座城市？",
+      "start": "P009",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C009",
+      "gold_answer_name": "西安",
+      "gold_path": [
+        {
+          "head": "P009",
+          "relation": "R01",
+          "tail": "I009"
+        },
+        {
+          "head": "I009",
+          "relation": "R09",
+          "tail": "C009"
+        }
+      ]
+    },
+    {
+      "id": "T0155",
+      "question": "论文《基于多任务学习的程序修复推理框架》的第一作者就职于哪所机构？",
+      "start": "A044",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I040",
+      "gold_answer_name": "长庚大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A044",
+          "relation": "R05",
+          "tail": "P200"
+        },
+        {
+          "head": "P200",
+          "relation": "R01",
+          "tail": "I040"
+        }
+      ]
+    },
+    {
+      "id": "T0156",
+      "question": "孔明阳的导师就职于哪所机构？",
+      "start": "P052",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I001",
+      "gold_answer_name": "北辰大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P052",
+          "relation": "R02",
+          "tail": "P001"
+        },
+        {
+          "head": "P001",
+          "relation": "R01",
+          "tail": "I001"
+        }
+      ]
+    },
+    {
+      "id": "T0157",
+      "question": "时梦妍所在机构位于哪座城市？",
+      "start": "P090",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C010",
+      "gold_answer_name": "天津",
+      "gold_path": [
+        {
+          "head": "P090",
+          "relation": "R01",
+          "tail": "I010"
+        },
+        {
+          "head": "I010",
+          "relation": "R09",
+          "tail": "C010"
+        }
+      ]
+    },
+    {
+      "id": "T0158",
+      "question": "苏春梅的导师的主研究领域是什么？",
+      "start": "P141",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T040",
+      "gold_answer_name": "公平性",
+      "gold_path": [
+        {
+          "head": "P141",
+          "relation": "R02",
+          "tail": "P034"
+        },
+        {
+          "head": "P034",
+          "relation": "R03",
+          "tail": "T040"
+        }
+      ]
+    },
+    {
+      "id": "T0159",
+      "question": "水国军的导师就职于哪所机构？",
+      "start": "P112",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I013",
+      "gold_answer_name": "松江大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P112",
+          "relation": "R02",
+          "tail": "P013"
+        },
+        {
+          "head": "P013",
+          "relation": "R01",
+          "tail": "I013"
+        }
+      ]
+    },
+    {
+      "id": "T0160",
+      "question": "论文《面向公平性的图注意力机制方法研究》的第一作者的主研究领域是什么？",
+      "start": "A117",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T063",
+      "gold_answer_name": "视频理解",
+      "gold_path": [
+        {
+          "head": "A117",
+          "relation": "R05",
+          "tail": "P086"
+        },
+        {
+          "head": "P086",
+          "relation": "R03",
+          "tail": "T063"
+        }
+      ]
+    },
+    {
+      "id": "T0161",
+      "question": "汤思竹的导师就职于哪所机构？",
+      "start": "P116",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I013",
+      "gold_answer_name": "松江大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P116",
+          "relation": "R02",
+          "tail": "P013"
+        },
+        {
+          "head": "P013",
+          "relation": "R01",
+          "tail": "I013"
+        }
+      ]
+    },
+    {
+      "id": "T0162",
+      "question": "汤一飞所在机构位于哪座城市？",
+      "start": "P114",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C014",
+      "gold_answer_name": "大连",
+      "gold_path": [
+        {
+          "head": "P114",
+          "relation": "R01",
+          "tail": "I034"
+        },
+        {
+          "head": "I034",
+          "relation": "R09",
+          "tail": "C014"
+        }
+      ]
+    },
+    {
+      "id": "T0163",
+      "question": "孔欣杰的导师的主研究领域是什么？",
+      "start": "P053",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T017",
+      "gold_answer_name": "推荐系统",
+      "gold_path": [
+        {
+          "head": "P053",
+          "relation": "R02",
+          "tail": "P019"
+        },
+        {
+          "head": "P019",
+          "relation": "R03",
+          "tail": "T017"
+        }
+      ]
+    },
+    {
+      "id": "T0164",
+      "question": "论文《面向可解释人工智能的神经符号融合方法研究》的第一作者的主研究领域是什么？",
+      "start": "A219",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T019",
+      "gold_answer_name": "问答系统",
+      "gold_path": [
+        {
+          "head": "A219",
+          "relation": "R05",
+          "tail": "P196"
+        },
+        {
+          "head": "P196",
+          "relation": "R03",
+          "tail": "T019"
+        }
+      ]
+    },
+    {
+      "id": "T0165",
+      "question": "卞一康的导师就职于哪所机构？",
+      "start": "P033",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I018",
+      "gold_answer_name": "青岚大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P033",
+          "relation": "R02",
+          "tail": "P018"
+        },
+        {
+          "head": "P018",
+          "relation": "R01",
+          "tail": "I018"
+        }
+      ]
+    },
+    {
+      "id": "T0166",
+      "question": "孟建安的导师就职于哪所机构？",
+      "start": "P055",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I008",
+      "gold_answer_name": "西江大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P055",
+          "relation": "R02",
+          "tail": "P008"
+        },
+        {
+          "head": "P008",
+          "relation": "R01",
+          "tail": "I008"
+        }
+      ]
+    },
+    {
+      "id": "T0167",
+      "question": "昌梓辰的导师的主研究领域是什么？",
+      "start": "P094",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T030",
+      "gold_answer_name": "自监督学习",
+      "gold_path": [
+        {
+          "head": "P094",
+          "relation": "R02",
+          "tail": "P015"
+        },
+        {
+          "head": "P015",
+          "relation": "R03",
+          "tail": "T030"
+        }
+      ]
+    },
+    {
+      "id": "T0168",
+      "question": "昌梦桐所在机构位于哪座城市？",
+      "start": "P095",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C015",
+      "gold_answer_name": "厦门",
+      "gold_path": [
+        {
+          "head": "P095",
+          "relation": "R01",
+          "tail": "I015"
+        },
+        {
+          "head": "I015",
+          "relation": "R09",
+          "tail": "C015"
+        }
+      ]
+    },
+    {
+      "id": "T0169",
+      "question": "论文《面向强化学习的规则增强方法研究》的第一作者的主研究领域是什么？",
+      "start": "A127",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T051",
+      "gold_answer_name": "知识推理",
+      "gold_path": [
+        {
+          "head": "A127",
+          "relation": "R05",
+          "tail": "P149"
+        },
+        {
+          "head": "P149",
+          "relation": "R03",
+          "tail": "T051"
+        }
+      ]
+    },
+    {
+      "id": "T0170",
+      "question": "常可怡的导师就职于哪所机构？",
+      "start": "P068",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I019",
+      "gold_answer_name": "云栖大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P068",
+          "relation": "R02",
+          "tail": "P019"
+        },
+        {
+          "head": "P019",
+          "relation": "R01",
+          "tail": "I019"
+        }
+      ]
+    },
+    {
+      "id": "T0171",
+      "question": "秦明强的导师就职于哪所机构？",
+      "start": "P130",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I009",
+      "gold_answer_name": "中原科技大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P130",
+          "relation": "R02",
+          "tail": "P049"
+        },
+        {
+          "head": "P049",
+          "relation": "R01",
+          "tail": "I009"
+        }
+      ]
+    },
+    {
+      "id": "T0172",
+      "question": "水俊慧所在机构位于哪座城市？",
+      "start": "P111",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C011",
+      "gold_answer_name": "重庆",
+      "gold_path": [
+        {
+          "head": "P111",
+          "relation": "R01",
+          "tail": "I031"
+        },
+        {
+          "head": "I031",
+          "relation": "R09",
+          "tail": "C011"
+        }
+      ]
+    },
+    {
+      "id": "T0173",
+      "question": "论文《融合多任务学习的语义推理模型》的第一作者就职于哪所机构？",
+      "start": "A249",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I038",
+      "gold_answer_name": "栖霞大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A249",
+          "relation": "R05",
+          "tail": "P078"
+        },
+        {
+          "head": "P078",
+          "relation": "R01",
+          "tail": "I038"
+        }
+      ]
+    },
+    {
+      "id": "T0174",
+      "question": "孟建安的导师的主研究领域是什么？",
+      "start": "P055",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T050",
+      "gold_answer_name": "计算社会科学",
+      "gold_path": [
+        {
+          "head": "P055",
+          "relation": "R02",
+          "tail": "P008"
+        },
+        {
+          "head": "P008",
+          "relation": "R03",
+          "tail": "T050"
+        }
+      ]
+    },
+    {
+      "id": "T0175",
+      "question": "傅海慧的导师就职于哪所机构？",
+      "start": "P021",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I020",
+      "gold_answer_name": "云栖大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P021",
+          "relation": "R02",
+          "tail": "P020"
+        },
+        {
+          "head": "P020",
+          "relation": "R01",
+          "tail": "I020"
+        }
+      ]
+    },
+    {
+      "id": "T0176",
+      "question": "韩夏欣的导师的主研究领域是什么？",
+      "start": "P185",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T066",
+      "gold_answer_name": "点云处理",
+      "gold_path": [
+        {
+          "head": "P185",
+          "relation": "R02",
+          "tail": "P069"
+        },
+        {
+          "head": "P069",
+          "relation": "R03",
+          "tail": "T066"
+        }
+      ]
+    },
+    {
+      "id": "T0177",
+      "question": "论文《面向点云处理的因果推断方法研究》的第一作者就职于哪所机构？",
+      "start": "A235",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I016",
+      "gold_answer_name": "雁回大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A235",
+          "relation": "R05",
+          "tail": "P056"
+        },
+        {
+          "head": "P056",
+          "relation": "R01",
+          "tail": "I016"
+        }
+      ]
+    },
+    {
+      "id": "T0178",
+      "question": "论文《元学习在可解释性中的应用》的第一作者的主研究领域是什么？",
+      "start": "A017",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T050",
+      "gold_answer_name": "计算社会科学",
+      "gold_path": [
+        {
+          "head": "A017",
+          "relation": "R05",
+          "tail": "P008"
+        },
+        {
+          "head": "P008",
+          "relation": "R03",
+          "tail": "T050"
+        }
+      ]
+    },
+    {
+      "id": "T0179",
+      "question": "许永然的导师的主研究领域是什么？",
+      "start": "P157",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T023",
+      "gold_answer_name": "神经符号计算",
+      "gold_path": [
+        {
+          "head": "P157",
+          "relation": "R02",
+          "tail": "P119"
+        },
+        {
+          "head": "P119",
+          "relation": "R03",
+          "tail": "T023"
+        }
+      ]
+    },
+    {
+      "id": "T0180",
+      "question": "论文《基于小样本微调的智能体推理框架》的第一作者的主研究领域是什么？",
+      "start": "A232",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T050",
+      "gold_answer_name": "计算社会科学",
+      "gold_path": [
+        {
+          "head": "A232",
+          "relation": "R05",
+          "tail": "P008"
+        },
+        {
+          "head": "P008",
+          "relation": "R03",
+          "tail": "T050"
+        }
+      ]
+    },
+    {
+      "id": "T0181",
+      "question": "论文《融合层次化建模的自然语言处理模型》的第一作者就职于哪所机构？",
+      "start": "A156",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I014",
+      "gold_answer_name": "松江大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A156",
+          "relation": "R05",
+          "tail": "P134"
+        },
+        {
+          "head": "P134",
+          "relation": "R01",
+          "tail": "I014"
+        }
+      ]
+    },
+    {
+      "id": "T0182",
+      "question": "论文《面向可信人工智能的层次化建模方法研究》的第一作者的主研究领域是什么？",
+      "start": "A110",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T079",
+      "gold_answer_name": "物联网",
+      "gold_path": [
+        {
+          "head": "A110",
+          "relation": "R05",
+          "tail": "P150"
+        },
+        {
+          "head": "P150",
+          "relation": "R03",
+          "tail": "T079"
+        }
+      ]
+    },
+    {
+      "id": "T0183",
+      "question": "鲍志远的导师的主研究领域是什么？",
+      "start": "P195",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T010",
+      "gold_answer_name": "多模态学习",
+      "gold_path": [
+        {
+          "head": "P195",
+          "relation": "R02",
+          "tail": "P106"
+        },
+        {
+          "head": "P106",
+          "relation": "R03",
+          "tail": "T010"
+        }
+      ]
+    },
+    {
+      "id": "T0184",
+      "question": "论文《基于图注意力机制的公平性推理框架》的第一作者的主研究领域是什么？",
+      "start": "A168",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T068",
+      "gold_answer_name": "动作识别",
+      "gold_path": [
+        {
+          "head": "A168",
+          "relation": "R05",
+          "tail": "P125"
+        },
+        {
+          "head": "P125",
+          "relation": "R03",
+          "tail": "T068"
+        }
+      ]
+    },
+    {
+      "id": "T0185",
+      "question": "论文《面向视觉问答的因果推断方法研究》的第一作者的主研究领域是什么？",
+      "start": "A131",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T046",
+      "gold_answer_name": "自动驾驶",
+      "gold_path": [
+        {
+          "head": "A131",
+          "relation": "R05",
+          "tail": "P007"
+        },
+        {
+          "head": "P007",
+          "relation": "R03",
+          "tail": "T046"
+        }
+      ]
+    },
+    {
+      "id": "T0186",
+      "question": "金浩豪所在机构位于哪座城市？",
+      "start": "P173",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C013",
+      "gold_answer_name": "青岛",
+      "gold_path": [
+        {
+          "head": "P173",
+          "relation": "R01",
+          "tail": "I013"
+        },
+        {
+          "head": "I013",
+          "relation": "R09",
+          "tail": "C013"
+        }
+      ]
+    },
+    {
+      "id": "T0187",
+      "question": "喻夏源的导师就职于哪所机构？",
+      "start": "P047",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I018",
+      "gold_answer_name": "青岚大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P047",
+          "relation": "R02",
+          "tail": "P018"
+        },
+        {
+          "head": "P018",
+          "relation": "R01",
+          "tail": "I018"
+        }
+      ]
+    },
+    {
+      "id": "T0188",
+      "question": "魏新辰的导师就职于哪所机构？",
+      "start": "P189",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I020",
+      "gold_answer_name": "云栖大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P189",
+          "relation": "R02",
+          "tail": "P100"
+        },
+        {
+          "head": "P100",
+          "relation": "R01",
+          "tail": "I020"
+        }
+      ]
+    },
+    {
+      "id": "T0189",
+      "question": "论文《融合检索增强的链接预测模型》的第一作者的主研究领域是什么？",
+      "start": "A185",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T050",
+      "gold_answer_name": "计算社会科学",
+      "gold_path": [
+        {
+          "head": "A185",
+          "relation": "R05",
+          "tail": "P008"
+        },
+        {
+          "head": "P008",
+          "relation": "R03",
+          "tail": "T050"
+        }
+      ]
+    },
+    {
+      "id": "T0190",
+      "question": "卞一康所在机构位于哪座城市？",
+      "start": "P033",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C013",
+      "gold_answer_name": "青岛",
+      "gold_path": [
+        {
+          "head": "P033",
+          "relation": "R01",
+          "tail": "I033"
+        },
+        {
+          "head": "I033",
+          "relation": "R09",
+          "tail": "C013"
+        }
+      ]
+    },
+    {
+      "id": "T0191",
+      "question": "李宇松所在机构位于哪座城市？",
+      "start": "P101",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C001",
+      "gold_answer_name": "北京",
+      "gold_path": [
+        {
+          "head": "P101",
+          "relation": "R01",
+          "tail": "I021"
+        },
+        {
+          "head": "I021",
+          "relation": "R09",
+          "tail": "C001"
+        }
+      ]
+    },
+    {
+      "id": "T0192",
+      "question": "潘佳飞的导师的主研究领域是什么？",
+      "start": "P121",
+      "hop": 2,
+      "template": "t2_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T054",
+      "gold_answer_name": "链接预测",
+      "gold_path": [
+        {
+          "head": "P121",
+          "relation": "R02",
+          "tail": "P064"
+        },
+        {
+          "head": "P064",
+          "relation": "R03",
+          "tail": "T054"
+        }
+      ]
+    },
+    {
+      "id": "T0193",
+      "question": "论文《融合神经符号融合的多模态学习模型》的第一作者的主研究领域是什么？",
+      "start": "A187",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T055",
+      "gold_answer_name": "实体对齐",
+      "gold_path": [
+        {
+          "head": "A187",
+          "relation": "R05",
+          "tail": "P116"
+        },
+        {
+          "head": "P116",
+          "relation": "R03",
+          "tail": "T055"
+        }
+      ]
+    },
+    {
+      "id": "T0194",
+      "question": "金浩豪的导师就职于哪所机构？",
+      "start": "P173",
+      "hop": 2,
+      "template": "t2_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I021",
+      "gold_answer_name": "星海理工大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P173",
+          "relation": "R02",
+          "tail": "P101"
+        },
+        {
+          "head": "P101",
+          "relation": "R01",
+          "tail": "I021"
+        }
+      ]
+    },
+    {
+      "id": "T0195",
+      "question": "严春鸣所在机构位于哪座城市？",
+      "start": "P003",
+      "hop": 2,
+      "template": "t2_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C003",
+      "gold_answer_name": "广州",
+      "gold_path": [
+        {
+          "head": "P003",
+          "relation": "R01",
+          "tail": "I003"
+        },
+        {
+          "head": "I003",
+          "relation": "R09",
+          "tail": "C003"
+        }
+      ]
+    },
+    {
+      "id": "T0196",
+      "question": "论文《面向视频理解的图注意力机制方法研究》的第一作者就职于哪所机构？",
+      "start": "A141",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I030",
+      "gold_answer_name": "北溟大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A141",
+          "relation": "R05",
+          "tail": "P110"
+        },
+        {
+          "head": "P110",
+          "relation": "R01",
+          "tail": "I030"
+        }
+      ]
+    },
+    {
+      "id": "T0197",
+      "question": "论文《基于自监督学习的语义推理推理框架》的第一作者的主研究领域是什么？",
+      "start": "A221",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T063",
+      "gold_answer_name": "视频理解",
+      "gold_path": [
+        {
+          "head": "A221",
+          "relation": "R05",
+          "tail": "P115"
+        },
+        {
+          "head": "P115",
+          "relation": "R03",
+          "tail": "T063"
+        }
+      ]
+    },
+    {
+      "id": "T0198",
+      "question": "论文《基于元学习的代码生成推理框架》的第一作者就职于哪所机构？",
+      "start": "A097",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I021",
+      "gold_answer_name": "星海理工大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A097",
+          "relation": "R05",
+          "tail": "P021"
+        },
+        {
+          "head": "P021",
+          "relation": "R01",
+          "tail": "I021"
+        }
+      ]
+    },
+    {
+      "id": "T0199",
+      "question": "论文《基于规则增强的视频理解推理框架》的第一作者就职于哪所机构？",
+      "start": "A269",
+      "hop": 2,
+      "template": "t2_paper_inst",
+      "answer_type": "institution",
+      "gold_answer": "I039",
+      "gold_answer_name": "长庚大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A269",
+          "relation": "R05",
+          "tail": "P159"
+        },
+        {
+          "head": "P159",
+          "relation": "R01",
+          "tail": "I039"
+        }
+      ]
+    },
+    {
+      "id": "T0200",
+      "question": "论文《面向链接预测的因果推断方法研究》的第一作者的主研究领域是什么？",
+      "start": "A115",
+      "hop": 2,
+      "template": "t2_paper_topic",
+      "answer_type": "topic",
+      "gold_answer": "T068",
+      "gold_answer_name": "动作识别",
+      "gold_path": [
+        {
+          "head": "A115",
+          "relation": "R05",
+          "tail": "P082"
+        },
+        {
+          "head": "P082",
+          "relation": "R03",
+          "tail": "T068"
+        }
+      ]
+    },
+    {
+      "id": "T0201",
+      "question": "论文《融合多任务学习的链接预测模型》的第一作者的导师就职于哪所机构？",
+      "start": "A178",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I016",
+      "gold_answer_name": "雁回大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A178",
+          "relation": "R05",
+          "tail": "P079"
+        },
+        {
+          "head": "P079",
+          "relation": "R02",
+          "tail": "P016"
+        },
+        {
+          "head": "P016",
+          "relation": "R01",
+          "tail": "I016"
+        }
+      ]
+    },
+    {
+      "id": "T0202",
+      "question": "常可怡的导师所在机构位于哪座城市？",
+      "start": "P068",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C019",
+      "gold_answer_name": "昆明",
+      "gold_path": [
+        {
+          "head": "P068",
+          "relation": "R02",
+          "tail": "P019"
+        },
+        {
+          "head": "P019",
+          "relation": "R01",
+          "tail": "I019"
+        },
+        {
+          "head": "I019",
+          "relation": "R09",
+          "tail": "C019"
+        }
+      ]
+    },
+    {
+      "id": "T0203",
+      "question": "蒋永鸣的导师的导师就职于哪所机构？",
+      "start": "P149",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I017",
+      "gold_answer_name": "青岚大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P149",
+          "relation": "R02",
+          "tail": "P024"
+        },
+        {
+          "head": "P024",
+          "relation": "R02",
+          "tail": "P017"
+        },
+        {
+          "head": "P017",
+          "relation": "R01",
+          "tail": "I017"
+        }
+      ]
+    },
+    {
+      "id": "T0204",
+      "question": "赵秋健的导师的导师就职于哪所机构？",
+      "start": "P165",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I017",
+      "gold_answer_name": "青岚大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P165",
+          "relation": "R02",
+          "tail": "P069"
+        },
+        {
+          "head": "P069",
+          "relation": "R02",
+          "tail": "P017"
+        },
+        {
+          "head": "P017",
+          "relation": "R01",
+          "tail": "I017"
+        }
+      ]
+    },
+    {
+      "id": "T0205",
+      "question": "论文《图注意力机制在联邦学习中的应用》的第一作者所在机构位于哪座城市？",
+      "start": "A275",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C005",
+      "gold_answer_name": "杭州",
+      "gold_path": [
+        {
+          "head": "A275",
+          "relation": "R05",
+          "tail": "P025"
+        },
+        {
+          "head": "P025",
+          "relation": "R01",
+          "tail": "I025"
+        },
+        {
+          "head": "I025",
+          "relation": "R09",
+          "tail": "C005"
+        }
+      ]
+    },
+    {
+      "id": "T0206",
+      "question": "许国辰的导师的导师的主研究领域是什么？",
+      "start": "P154",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T053",
+      "gold_answer_name": "社群发现",
+      "gold_path": [
+        {
+          "head": "P154",
+          "relation": "R02",
+          "tail": "P114"
+        },
+        {
+          "head": "P114",
+          "relation": "R02",
+          "tail": "P009"
+        },
+        {
+          "head": "P009",
+          "relation": "R03",
+          "tail": "T053"
+        }
+      ]
+    },
+    {
+      "id": "T0207",
+      "question": "赵宇飞的导师的导师的主研究领域是什么？",
+      "start": "P164",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T063",
+      "gold_answer_name": "视频理解",
+      "gold_path": [
+        {
+          "head": "P164",
+          "relation": "R02",
+          "tail": "P098"
+        },
+        {
+          "head": "P098",
+          "relation": "R02",
+          "tail": "P017"
+        },
+        {
+          "head": "P017",
+          "relation": "R03",
+          "tail": "T063"
+        }
+      ]
+    },
+    {
+      "id": "T0208",
+      "question": "论文《基于自监督学习的语义分割推理框架》的第一作者所在机构位于哪座城市？",
+      "start": "A014",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C003",
+      "gold_answer_name": "广州",
+      "gold_path": [
+        {
+          "head": "A014",
+          "relation": "R05",
+          "tail": "P043"
+        },
+        {
+          "head": "P043",
+          "relation": "R01",
+          "tail": "I003"
+        },
+        {
+          "head": "I003",
+          "relation": "R09",
+          "tail": "C003"
+        }
+      ]
+    },
+    {
+      "id": "T0209",
+      "question": "论文《基于自监督学习的机器学习推理框架》的第一作者的导师就职于哪所机构？",
+      "start": "A136",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I024",
+      "gold_answer_name": "望江大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A136",
+          "relation": "R05",
+          "tail": "P125"
+        },
+        {
+          "head": "P125",
+          "relation": "R02",
+          "tail": "P024"
+        },
+        {
+          "head": "P024",
+          "relation": "R01",
+          "tail": "I024"
+        }
+      ]
+    },
+    {
+      "id": "T0210",
+      "question": "魏新辰的导师所在机构位于哪座城市？",
+      "start": "P189",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C020",
+      "gold_answer_name": "哈尔滨",
+      "gold_path": [
+        {
+          "head": "P189",
+          "relation": "R02",
+          "tail": "P100"
+        },
+        {
+          "head": "P100",
+          "relation": "R01",
+          "tail": "I020"
+        },
+        {
+          "head": "I020",
+          "relation": "R09",
+          "tail": "C020"
+        }
+      ]
+    },
+    {
+      "id": "T0211",
+      "question": "赵宇飞的导师所在机构位于哪座城市？",
+      "start": "P164",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C018",
+      "gold_answer_name": "郑州",
+      "gold_path": [
+        {
+          "head": "P164",
+          "relation": "R02",
+          "tail": "P098"
+        },
+        {
+          "head": "P098",
+          "relation": "R01",
+          "tail": "I018"
+        },
+        {
+          "head": "I018",
+          "relation": "R09",
+          "tail": "C018"
+        }
+      ]
+    },
+    {
+      "id": "T0212",
+      "question": "论文《面向知识表示的自监督学习方法研究》的第一作者的导师就职于哪所机构？",
+      "start": "A175",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I016",
+      "gold_answer_name": "雁回大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A175",
+          "relation": "R05",
+          "tail": "P061"
+        },
+        {
+          "head": "P061",
+          "relation": "R02",
+          "tail": "P016"
+        },
+        {
+          "head": "P016",
+          "relation": "R01",
+          "tail": "I016"
+        }
+      ]
+    },
+    {
+      "id": "T0213",
+      "question": "论文《自监督学习在信息检索中的应用》的第一作者的导师就职于哪所机构？",
+      "start": "A021",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I007",
+      "gold_answer_name": "西江大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A021",
+          "relation": "R05",
+          "tail": "P049"
+        },
+        {
+          "head": "P049",
+          "relation": "R02",
+          "tail": "P007"
+        },
+        {
+          "head": "P007",
+          "relation": "R01",
+          "tail": "I007"
+        }
+      ]
+    },
+    {
+      "id": "T0214",
+      "question": "柳静飞的导师所在机构位于哪座城市？",
+      "start": "P105",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C012",
+      "gold_answer_name": "苏州",
+      "gold_path": [
+        {
+          "head": "P105",
+          "relation": "R02",
+          "tail": "P012"
+        },
+        {
+          "head": "P012",
+          "relation": "R01",
+          "tail": "I012"
+        },
+        {
+          "head": "I012",
+          "relation": "R09",
+          "tail": "C012"
+        }
+      ]
+    },
+    {
+      "id": "T0215",
+      "question": "雷建桐的导师的导师的主研究领域是什么？",
+      "start": "P179",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T019",
+      "gold_answer_name": "问答系统",
+      "gold_path": [
+        {
+          "head": "P179",
+          "relation": "R02",
+          "tail": "P025"
+        },
+        {
+          "head": "P025",
+          "relation": "R02",
+          "tail": "P018"
+        },
+        {
+          "head": "P018",
+          "relation": "R03",
+          "tail": "T019"
+        }
+      ]
+    },
+    {
+      "id": "T0216",
+      "question": "论文《基于规则增强的语义推理推理框架》的第一作者所在机构位于哪座城市？",
+      "start": "A072",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C001",
+      "gold_answer_name": "北京",
+      "gold_path": [
+        {
+          "head": "A072",
+          "relation": "R05",
+          "tail": "P141"
+        },
+        {
+          "head": "P141",
+          "relation": "R01",
+          "tail": "I021"
+        },
+        {
+          "head": "I021",
+          "relation": "R09",
+          "tail": "C001"
+        }
+      ]
+    },
+    {
+      "id": "T0217",
+      "question": "唐宇军的导师所在机构位于哪座城市？",
+      "start": "P045",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C007",
+      "gold_answer_name": "武汉",
+      "gold_path": [
+        {
+          "head": "P045",
+          "relation": "R02",
+          "tail": "P007"
+        },
+        {
+          "head": "P007",
+          "relation": "R01",
+          "tail": "I007"
+        },
+        {
+          "head": "I007",
+          "relation": "R09",
+          "tail": "C007"
+        }
+      ]
+    },
+    {
+      "id": "T0218",
+      "question": "邬静敏的导师的导师就职于哪所机构？",
+      "start": "P168",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I004",
+      "gold_answer_name": "南岭大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P168",
+          "relation": "R02",
+          "tail": "P066"
+        },
+        {
+          "head": "P066",
+          "relation": "R02",
+          "tail": "P004"
+        },
+        {
+          "head": "P004",
+          "relation": "R01",
+          "tail": "I004"
+        }
+      ]
+    },
+    {
+      "id": "T0219",
+      "question": "赵一怡的导师的导师就职于哪所机构？",
+      "start": "P163",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I019",
+      "gold_answer_name": "云栖大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P163",
+          "relation": "R02",
+          "tail": "P082"
+        },
+        {
+          "head": "P082",
+          "relation": "R02",
+          "tail": "P019"
+        },
+        {
+          "head": "P019",
+          "relation": "R01",
+          "tail": "I019"
+        }
+      ]
+    },
+    {
+      "id": "T0220",
+      "question": "论文《面向图像生成的规则增强方法研究》的第一作者所在机构位于哪座城市？",
+      "start": "A043",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C015",
+      "gold_answer_name": "厦门",
+      "gold_path": [
+        {
+          "head": "A043",
+          "relation": "R05",
+          "tail": "P055"
+        },
+        {
+          "head": "P055",
+          "relation": "R01",
+          "tail": "I015"
+        },
+        {
+          "head": "I015",
+          "relation": "R09",
+          "tail": "C015"
+        }
+      ]
+    },
+    {
+      "id": "T0221",
+      "question": "苏永豪的导师的导师就职于哪所机构？",
+      "start": "P142",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I012",
+      "gold_answer_name": "云麓大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P142",
+          "relation": "R02",
+          "tail": "P050"
+        },
+        {
+          "head": "P050",
+          "relation": "R02",
+          "tail": "P012"
+        },
+        {
+          "head": "P012",
+          "relation": "R01",
+          "tail": "I012"
+        }
+      ]
+    },
+    {
+      "id": "T0222",
+      "question": "论文《元学习在自监督学习中的应用》的第一作者的导师就职于哪所机构？",
+      "start": "A192",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I025",
+      "gold_answer_name": "临川大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A192",
+          "relation": "R05",
+          "tail": "P159"
+        },
+        {
+          "head": "P159",
+          "relation": "R02",
+          "tail": "P105"
+        },
+        {
+          "head": "P105",
+          "relation": "R01",
+          "tail": "I025"
+        }
+      ]
+    },
+    {
+      "id": "T0223",
+      "question": "康夏轩的导师所在机构位于哪座城市？",
+      "start": "P076",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C002",
+      "gold_answer_name": "上海",
+      "gold_path": [
+        {
+          "head": "P076",
+          "relation": "R02",
+          "tail": "P002"
+        },
+        {
+          "head": "P002",
+          "relation": "R01",
+          "tail": "I002"
+        },
+        {
+          "head": "I002",
+          "relation": "R09",
+          "tail": "C002"
+        }
+      ]
+    },
+    {
+      "id": "T0224",
+      "question": "论文《基于持续学习的推荐系统推理框架》的第一作者的导师就职于哪所机构？",
+      "start": "A093",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I016",
+      "gold_answer_name": "雁回大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A093",
+          "relation": "R05",
+          "tail": "P180"
+        },
+        {
+          "head": "P180",
+          "relation": "R02",
+          "tail": "P096"
+        },
+        {
+          "head": "P096",
+          "relation": "R01",
+          "tail": "I016"
+        }
+      ]
+    },
+    {
+      "id": "T0225",
+      "question": "苏春梅的导师所在机构位于哪座城市？",
+      "start": "P141",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C014",
+      "gold_answer_name": "大连",
+      "gold_path": [
+        {
+          "head": "P141",
+          "relation": "R02",
+          "tail": "P034"
+        },
+        {
+          "head": "P034",
+          "relation": "R01",
+          "tail": "I034"
+        },
+        {
+          "head": "I034",
+          "relation": "R09",
+          "tail": "C014"
+        }
+      ]
+    },
+    {
+      "id": "T0226",
+      "question": "鲁可军的导师的导师就职于哪所机构？",
+      "start": "P191",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I012",
+      "gold_answer_name": "云麓大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P191",
+          "relation": "R02",
+          "tail": "P028"
+        },
+        {
+          "head": "P028",
+          "relation": "R02",
+          "tail": "P012"
+        },
+        {
+          "head": "P012",
+          "relation": "R01",
+          "tail": "I012"
+        }
+      ]
+    },
+    {
+      "id": "T0227",
+      "question": "论文《面向元学习的层次化建模方法研究》的第一作者的导师就职于哪所机构？",
+      "start": "A015",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I029",
+      "gold_answer_name": "北溟大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A015",
+          "relation": "R05",
+          "tail": "P127"
+        },
+        {
+          "head": "P127",
+          "relation": "R02",
+          "tail": "P109"
+        },
+        {
+          "head": "P109",
+          "relation": "R01",
+          "tail": "I029"
+        }
+      ]
+    },
+    {
+      "id": "T0228",
+      "question": "论文《融合层次化建模的元学习模型》的第一作者所在机构位于哪座城市？",
+      "start": "A216",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C004",
+      "gold_answer_name": "深圳",
+      "gold_path": [
+        {
+          "head": "A216",
+          "relation": "R05",
+          "tail": "P144"
+        },
+        {
+          "head": "P144",
+          "relation": "R01",
+          "tail": "I024"
+        },
+        {
+          "head": "I024",
+          "relation": "R09",
+          "tail": "C004"
+        }
+      ]
+    },
+    {
+      "id": "T0229",
+      "question": "皮诗强的导师的导师的主研究领域是什么？",
+      "start": "P128",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T063",
+      "gold_answer_name": "视频理解",
+      "gold_path": [
+        {
+          "head": "P128",
+          "relation": "R02",
+          "tail": "P051"
+        },
+        {
+          "head": "P051",
+          "relation": "R02",
+          "tail": "P017"
+        },
+        {
+          "head": "P017",
+          "relation": "R03",
+          "tail": "T063"
+        }
+      ]
+    },
+    {
+      "id": "T0230",
+      "question": "秦明强的导师所在机构位于哪座城市？",
+      "start": "P130",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C009",
+      "gold_answer_name": "西安",
+      "gold_path": [
+        {
+          "head": "P130",
+          "relation": "R02",
+          "tail": "P049"
+        },
+        {
+          "head": "P049",
+          "relation": "R01",
+          "tail": "I009"
+        },
+        {
+          "head": "I009",
+          "relation": "R09",
+          "tail": "C009"
+        }
+      ]
+    },
+    {
+      "id": "T0231",
+      "question": "汤晓文的导师所在机构位于哪座城市？",
+      "start": "P117",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C006",
+      "gold_answer_name": "南京",
+      "gold_path": [
+        {
+          "head": "P117",
+          "relation": "R02",
+          "tail": "P006"
+        },
+        {
+          "head": "P006",
+          "relation": "R01",
+          "tail": "I006"
+        },
+        {
+          "head": "I006",
+          "relation": "R09",
+          "tail": "C006"
+        }
+      ]
+    },
+    {
+      "id": "T0232",
+      "question": "水国军的导师所在机构位于哪座城市？",
+      "start": "P112",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C013",
+      "gold_answer_name": "青岛",
+      "gold_path": [
+        {
+          "head": "P112",
+          "relation": "R02",
+          "tail": "P013"
+        },
+        {
+          "head": "P013",
+          "relation": "R01",
+          "tail": "I013"
+        },
+        {
+          "head": "I013",
+          "relation": "R09",
+          "tail": "C013"
+        }
+      ]
+    },
+    {
+      "id": "T0233",
+      "question": "鲍建松的导师的导师的主研究领域是什么？",
+      "start": "P194",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T008",
+      "gold_answer_name": "机器学习",
+      "gold_path": [
+        {
+          "head": "P194",
+          "relation": "R02",
+          "tail": "P120"
+        },
+        {
+          "head": "P120",
+          "relation": "R02",
+          "tail": "P014"
+        },
+        {
+          "head": "P014",
+          "relation": "R03",
+          "tail": "T008"
+        }
+      ]
+    },
+    {
+      "id": "T0234",
+      "question": "郑秋妍的导师的导师就职于哪所机构？",
+      "start": "P171",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I020",
+      "gold_answer_name": "云栖大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P171",
+          "relation": "R02",
+          "tail": "P040"
+        },
+        {
+          "head": "P040",
+          "relation": "R02",
+          "tail": "P020"
+        },
+        {
+          "head": "P020",
+          "relation": "R01",
+          "tail": "I020"
+        }
+      ]
+    },
+    {
+      "id": "T0235",
+      "question": "黄佳辰的导师所在机构位于哪座城市？",
+      "start": "P196",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C009",
+      "gold_answer_name": "西安",
+      "gold_path": [
+        {
+          "head": "P196",
+          "relation": "R02",
+          "tail": "P109"
+        },
+        {
+          "head": "P109",
+          "relation": "R01",
+          "tail": "I029"
+        },
+        {
+          "head": "I029",
+          "relation": "R09",
+          "tail": "C009"
+        }
+      ]
+    },
+    {
+      "id": "T0236",
+      "question": "苏佳鸣的导师所在机构位于哪座城市？",
+      "start": "P140",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C013",
+      "gold_answer_name": "青岛",
+      "gold_path": [
+        {
+          "head": "P140",
+          "relation": "R02",
+          "tail": "P053"
+        },
+        {
+          "head": "P053",
+          "relation": "R01",
+          "tail": "I013"
+        },
+        {
+          "head": "I013",
+          "relation": "R09",
+          "tail": "C013"
+        }
+      ]
+    },
+    {
+      "id": "T0237",
+      "question": "论文《基于图注意力机制的问答系统推理框架》的第一作者所在机构位于哪座城市？",
+      "start": "A210",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C005",
+      "gold_answer_name": "杭州",
+      "gold_path": [
+        {
+          "head": "A210",
+          "relation": "R05",
+          "tail": "P085"
+        },
+        {
+          "head": "P085",
+          "relation": "R01",
+          "tail": "I005"
+        },
+        {
+          "head": "I005",
+          "relation": "R09",
+          "tail": "C005"
+        }
+      ]
+    },
+    {
+      "id": "T0238",
+      "question": "齐嘉妍的导师所在机构位于哪座城市？",
+      "start": "P197",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C016",
+      "gold_answer_name": "长沙",
+      "gold_path": [
+        {
+          "head": "P197",
+          "relation": "R02",
+          "tail": "P096"
+        },
+        {
+          "head": "P096",
+          "relation": "R01",
+          "tail": "I016"
+        },
+        {
+          "head": "I016",
+          "relation": "R09",
+          "tail": "C016"
+        }
+      ]
+    },
+    {
+      "id": "T0239",
+      "question": "鲍可兰的导师的导师就职于哪所机构？",
+      "start": "P193",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I004",
+      "gold_answer_name": "南岭大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P193",
+          "relation": "R02",
+          "tail": "P042"
+        },
+        {
+          "head": "P042",
+          "relation": "R02",
+          "tail": "P004"
+        },
+        {
+          "head": "P004",
+          "relation": "R01",
+          "tail": "I004"
+        }
+      ]
+    },
+    {
+      "id": "T0240",
+      "question": "论文《融合知识蒸馏的边缘智能模型》的第一作者的导师就职于哪所机构？",
+      "start": "A244",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I006",
+      "gold_answer_name": "东海理工大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A244",
+          "relation": "R05",
+          "tail": "P144"
+        },
+        {
+          "head": "P144",
+          "relation": "R02",
+          "tail": "P086"
+        },
+        {
+          "head": "P086",
+          "relation": "R01",
+          "tail": "I006"
+        }
+      ]
+    },
+    {
+      "id": "T0241",
+      "question": "戚永康的导师所在机构位于哪座城市？",
+      "start": "P086",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C008",
+      "gold_answer_name": "成都",
+      "gold_path": [
+        {
+          "head": "P086",
+          "relation": "R02",
+          "tail": "P008"
+        },
+        {
+          "head": "P008",
+          "relation": "R01",
+          "tail": "I008"
+        },
+        {
+          "head": "I008",
+          "relation": "R09",
+          "tail": "C008"
+        }
+      ]
+    },
+    {
+      "id": "T0242",
+      "question": "岑梦柏的导师所在机构位于哪座城市？",
+      "start": "P066",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C004",
+      "gold_answer_name": "深圳",
+      "gold_path": [
+        {
+          "head": "P066",
+          "relation": "R02",
+          "tail": "P004"
+        },
+        {
+          "head": "P004",
+          "relation": "R01",
+          "tail": "I004"
+        },
+        {
+          "head": "I004",
+          "relation": "R09",
+          "tail": "C004"
+        }
+      ]
+    },
+    {
+      "id": "T0243",
+      "question": "论文《层次化建模在小样本学习中的应用》的第一作者的导师就职于哪所机构？",
+      "start": "A239",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I016",
+      "gold_answer_name": "雁回大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A239",
+          "relation": "R05",
+          "tail": "P022"
+        },
+        {
+          "head": "P022",
+          "relation": "R02",
+          "tail": "P016"
+        },
+        {
+          "head": "P016",
+          "relation": "R01",
+          "tail": "I016"
+        }
+      ]
+    },
+    {
+      "id": "T0244",
+      "question": "论文《因果推断在机器人学习中的应用》的第一作者所在机构位于哪座城市？",
+      "start": "A234",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C018",
+      "gold_answer_name": "郑州",
+      "gold_path": [
+        {
+          "head": "A234",
+          "relation": "R05",
+          "tail": "P018"
+        },
+        {
+          "head": "P018",
+          "relation": "R01",
+          "tail": "I018"
+        },
+        {
+          "head": "I018",
+          "relation": "R09",
+          "tail": "C018"
+        }
+      ]
+    },
+    {
+      "id": "T0245",
+      "question": "苏永豪的导师的导师的主研究领域是什么？",
+      "start": "P142",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T055",
+      "gold_answer_name": "实体对齐",
+      "gold_path": [
+        {
+          "head": "P142",
+          "relation": "R02",
+          "tail": "P050"
+        },
+        {
+          "head": "P050",
+          "relation": "R02",
+          "tail": "P012"
+        },
+        {
+          "head": "P012",
+          "relation": "R03",
+          "tail": "T055"
+        }
+      ]
+    },
+    {
+      "id": "T0246",
+      "question": "范一妍的导师的导师就职于哪所机构？",
+      "start": "P143",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I003",
+      "gold_answer_name": "南岭大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P143",
+          "relation": "R02",
+          "tail": "P048"
+        },
+        {
+          "head": "P048",
+          "relation": "R02",
+          "tail": "P003"
+        },
+        {
+          "head": "P003",
+          "relation": "R01",
+          "tail": "I003"
+        }
+      ]
+    },
+    {
+      "id": "T0247",
+      "question": "魏新伟的导师所在机构位于哪座城市？",
+      "start": "P188",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C003",
+      "gold_answer_name": "广州",
+      "gold_path": [
+        {
+          "head": "P188",
+          "relation": "R02",
+          "tail": "P083"
+        },
+        {
+          "head": "P083",
+          "relation": "R01",
+          "tail": "I003"
+        },
+        {
+          "head": "I003",
+          "relation": "R09",
+          "tail": "C003"
+        }
+      ]
+    },
+    {
+      "id": "T0248",
+      "question": "齐浩伟的导师的导师的主研究领域是什么？",
+      "start": "P198",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T035",
+      "gold_answer_name": "检索增强生成",
+      "gold_path": [
+        {
+          "head": "P198",
+          "relation": "R02",
+          "tail": "P040"
+        },
+        {
+          "head": "P040",
+          "relation": "R02",
+          "tail": "P020"
+        },
+        {
+          "head": "P020",
+          "relation": "R03",
+          "tail": "T035"
+        }
+      ]
+    },
+    {
+      "id": "T0249",
+      "question": "论文《面向知识推理的知识蒸馏方法研究》的第一作者的导师就职于哪所机构？",
+      "start": "A054",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I026",
+      "gold_answer_name": "临川大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A054",
+          "relation": "R05",
+          "tail": "P195"
+        },
+        {
+          "head": "P195",
+          "relation": "R02",
+          "tail": "P106"
+        },
+        {
+          "head": "P106",
+          "relation": "R01",
+          "tail": "I026"
+        }
+      ]
+    },
+    {
+      "id": "T0250",
+      "question": "王宇平的导师的导师就职于哪所机构？",
+      "start": "P123",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I008",
+      "gold_answer_name": "西江大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P123",
+          "relation": "R02",
+          "tail": "P086"
+        },
+        {
+          "head": "P086",
+          "relation": "R02",
+          "tail": "P008"
+        },
+        {
+          "head": "P008",
+          "relation": "R01",
+          "tail": "I008"
+        }
+      ]
+    },
+    {
+      "id": "T0251",
+      "question": "萧雨竹的导师的导师的主研究领域是什么？",
+      "start": "P146",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T013",
+      "gold_answer_name": "知识表示",
+      "gold_path": [
+        {
+          "head": "P146",
+          "relation": "R02",
+          "tail": "P027"
+        },
+        {
+          "head": "P027",
+          "relation": "R02",
+          "tail": "P016"
+        },
+        {
+          "head": "P016",
+          "relation": "R03",
+          "tail": "T013"
+        }
+      ]
+    },
+    {
+      "id": "T0252",
+      "question": "论文《面向智能体的规则增强方法研究》的第一作者所在机构位于哪座城市？",
+      "start": "A068",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C009",
+      "gold_answer_name": "西安",
+      "gold_path": [
+        {
+          "head": "A068",
+          "relation": "R05",
+          "tail": "P189"
+        },
+        {
+          "head": "P189",
+          "relation": "R01",
+          "tail": "I029"
+        },
+        {
+          "head": "I029",
+          "relation": "R09",
+          "tail": "C009"
+        }
+      ]
+    },
+    {
+      "id": "T0253",
+      "question": "罗诗平的导师的导师的主研究领域是什么？",
+      "start": "P139",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T053",
+      "gold_answer_name": "社群发现",
+      "gold_path": [
+        {
+          "head": "P139",
+          "relation": "R02",
+          "tail": "P065"
+        },
+        {
+          "head": "P065",
+          "relation": "R02",
+          "tail": "P009"
+        },
+        {
+          "head": "P009",
+          "relation": "R03",
+          "tail": "T053"
+        }
+      ]
+    },
+    {
+      "id": "T0254",
+      "question": "邬静敏的导师所在机构位于哪座城市？",
+      "start": "P168",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C006",
+      "gold_answer_name": "南京",
+      "gold_path": [
+        {
+          "head": "P168",
+          "relation": "R02",
+          "tail": "P066"
+        },
+        {
+          "head": "P066",
+          "relation": "R01",
+          "tail": "I026"
+        },
+        {
+          "head": "I026",
+          "relation": "R09",
+          "tail": "C006"
+        }
+      ]
+    },
+    {
+      "id": "T0255",
+      "question": "论文《面向隐私计算的元学习方法研究》的第一作者所在机构位于哪座城市？",
+      "start": "A144",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C003",
+      "gold_answer_name": "广州",
+      "gold_path": [
+        {
+          "head": "A144",
+          "relation": "R05",
+          "tail": "P083"
+        },
+        {
+          "head": "P083",
+          "relation": "R01",
+          "tail": "I003"
+        },
+        {
+          "head": "I003",
+          "relation": "R09",
+          "tail": "C003"
+        }
+      ]
+    },
+    {
+      "id": "T0256",
+      "question": "论文《融合元学习的知识推理模型》的第一作者所在机构位于哪座城市？",
+      "start": "A016",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C010",
+      "gold_answer_name": "天津",
+      "gold_path": [
+        {
+          "head": "A016",
+          "relation": "R05",
+          "tail": "P030"
+        },
+        {
+          "head": "P030",
+          "relation": "R01",
+          "tail": "I030"
+        },
+        {
+          "head": "I030",
+          "relation": "R09",
+          "tail": "C010"
+        }
+      ]
+    },
+    {
+      "id": "T0257",
+      "question": "郎国华的导师的导师就职于哪所机构？",
+      "start": "P170",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I015",
+      "gold_answer_name": "雁回大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P170",
+          "relation": "R02",
+          "tail": "P080"
+        },
+        {
+          "head": "P080",
+          "relation": "R02",
+          "tail": "P015"
+        },
+        {
+          "head": "P015",
+          "relation": "R01",
+          "tail": "I015"
+        }
+      ]
+    },
+    {
+      "id": "T0258",
+      "question": "论文《基于强化学习的软件分析推理框架》的第一作者所在机构位于哪座城市？",
+      "start": "A288",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C005",
+      "gold_answer_name": "杭州",
+      "gold_path": [
+        {
+          "head": "A288",
+          "relation": "R05",
+          "tail": "P185"
+        },
+        {
+          "head": "P185",
+          "relation": "R01",
+          "tail": "I025"
+        },
+        {
+          "head": "I025",
+          "relation": "R09",
+          "tail": "C005"
+        }
+      ]
+    },
+    {
+      "id": "T0259",
+      "question": "袁可源的导师所在机构位于哪座城市？",
+      "start": "P152",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C008",
+      "gold_answer_name": "成都",
+      "gold_path": [
+        {
+          "head": "P152",
+          "relation": "R02",
+          "tail": "P028"
+        },
+        {
+          "head": "P028",
+          "relation": "R01",
+          "tail": "I028"
+        },
+        {
+          "head": "I028",
+          "relation": "R09",
+          "tail": "C008"
+        }
+      ]
+    },
+    {
+      "id": "T0260",
+      "question": "论文《面向行人重识别的多任务学习方法研究》的第一作者所在机构位于哪座城市？",
+      "start": "A049",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C004",
+      "gold_answer_name": "深圳",
+      "gold_path": [
+        {
+          "head": "A049",
+          "relation": "R05",
+          "tail": "P004"
+        },
+        {
+          "head": "P004",
+          "relation": "R01",
+          "tail": "I004"
+        },
+        {
+          "head": "I004",
+          "relation": "R09",
+          "tail": "C004"
+        }
+      ]
+    },
+    {
+      "id": "T0261",
+      "question": "论文《融合强化学习的机器学习模型》的第一作者的导师就职于哪所机构？",
+      "start": "A066",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I033",
+      "gold_answer_name": "西洲大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A066",
+          "relation": "R05",
+          "tail": "P181"
+        },
+        {
+          "head": "P181",
+          "relation": "R02",
+          "tail": "P033"
+        },
+        {
+          "head": "P033",
+          "relation": "R01",
+          "tail": "I033"
+        }
+      ]
+    },
+    {
+      "id": "T0262",
+      "question": "潘佳飞的导师的导师的主研究领域是什么？",
+      "start": "P121",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T013",
+      "gold_answer_name": "知识表示",
+      "gold_path": [
+        {
+          "head": "P121",
+          "relation": "R02",
+          "tail": "P064"
+        },
+        {
+          "head": "P064",
+          "relation": "R02",
+          "tail": "P016"
+        },
+        {
+          "head": "P016",
+          "relation": "R03",
+          "tail": "T013"
+        }
+      ]
+    },
+    {
+      "id": "T0263",
+      "question": "论文《融合因果推断的强化学习模型》的第一作者所在机构位于哪座城市？",
+      "start": "A163",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C016",
+      "gold_answer_name": "长沙",
+      "gold_path": [
+        {
+          "head": "A163",
+          "relation": "R05",
+          "tail": "P156"
+        },
+        {
+          "head": "P156",
+          "relation": "R01",
+          "tail": "I036"
+        },
+        {
+          "head": "I036",
+          "relation": "R09",
+          "tail": "C016"
+        }
+      ]
+    },
+    {
+      "id": "T0264",
+      "question": "论文《基于自监督学习的动作识别推理框架》的第一作者所在机构位于哪座城市？",
+      "start": "A035",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C008",
+      "gold_answer_name": "成都",
+      "gold_path": [
+        {
+          "head": "A035",
+          "relation": "R05",
+          "tail": "P128"
+        },
+        {
+          "head": "P128",
+          "relation": "R01",
+          "tail": "I008"
+        },
+        {
+          "head": "I008",
+          "relation": "R09",
+          "tail": "C008"
+        }
+      ]
+    },
+    {
+      "id": "T0265",
+      "question": "论文《检索增强在计算社会科学中的应用》的第一作者所在机构位于哪座城市？",
+      "start": "A109",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C004",
+      "gold_answer_name": "深圳",
+      "gold_path": [
+        {
+          "head": "A109",
+          "relation": "R05",
+          "tail": "P004"
+        },
+        {
+          "head": "P004",
+          "relation": "R01",
+          "tail": "I004"
+        },
+        {
+          "head": "I004",
+          "relation": "R09",
+          "tail": "C004"
+        }
+      ]
+    },
+    {
+      "id": "T0266",
+      "question": "论文《神经符号融合在音乐生成中的应用》的第一作者的导师就职于哪所机构？",
+      "start": "A280",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I005",
+      "gold_answer_name": "东海理工大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A280",
+          "relation": "R05",
+          "tail": "P038"
+        },
+        {
+          "head": "P038",
+          "relation": "R02",
+          "tail": "P005"
+        },
+        {
+          "head": "P005",
+          "relation": "R01",
+          "tail": "I005"
+        }
+      ]
+    },
+    {
+      "id": "T0267",
+      "question": "贺晓兰的导师的导师的主研究领域是什么？",
+      "start": "P162",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T053",
+      "gold_answer_name": "社群发现",
+      "gold_path": [
+        {
+          "head": "P162",
+          "relation": "R02",
+          "tail": "P065"
+        },
+        {
+          "head": "P065",
+          "relation": "R02",
+          "tail": "P009"
+        },
+        {
+          "head": "P009",
+          "relation": "R03",
+          "tail": "T053"
+        }
+      ]
+    },
+    {
+      "id": "T0268",
+      "question": "邬一伟的导师的导师就职于哪所机构？",
+      "start": "P166",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I002",
+      "gold_answer_name": "北辰大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P166",
+          "relation": "R02",
+          "tail": "P119"
+        },
+        {
+          "head": "P119",
+          "relation": "R02",
+          "tail": "P002"
+        },
+        {
+          "head": "P002",
+          "relation": "R01",
+          "tail": "I002"
+        }
+      ]
+    },
+    {
+      "id": "T0269",
+      "question": "论文《基于跨模态对齐的事件抽取推理框架》的第一作者的导师就职于哪所机构？",
+      "start": "A157",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I020",
+      "gold_answer_name": "云栖大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A157",
+          "relation": "R05",
+          "tail": "P103"
+        },
+        {
+          "head": "P103",
+          "relation": "R02",
+          "tail": "P020"
+        },
+        {
+          "head": "P020",
+          "relation": "R01",
+          "tail": "I020"
+        }
+      ]
+    },
+    {
+      "id": "T0270",
+      "question": "论文《面向信息检索的知识蒸馏方法研究》的第一作者所在机构位于哪座城市？",
+      "start": "A258",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C009",
+      "gold_answer_name": "西安",
+      "gold_path": [
+        {
+          "head": "A258",
+          "relation": "R05",
+          "tail": "P049"
+        },
+        {
+          "head": "P049",
+          "relation": "R01",
+          "tail": "I009"
+        },
+        {
+          "head": "I009",
+          "relation": "R09",
+          "tail": "C009"
+        }
+      ]
+    },
+    {
+      "id": "T0271",
+      "question": "韩夏欣的导师的导师就职于哪所机构？",
+      "start": "P185",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I017",
+      "gold_answer_name": "青岚大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P185",
+          "relation": "R02",
+          "tail": "P069"
+        },
+        {
+          "head": "P069",
+          "relation": "R02",
+          "tail": "P017"
+        },
+        {
+          "head": "P017",
+          "relation": "R01",
+          "tail": "I017"
+        }
+      ]
+    },
+    {
+      "id": "T0272",
+      "question": "鲁一轩的导师的导师的主研究领域是什么？",
+      "start": "P190",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T030",
+      "gold_answer_name": "自监督学习",
+      "gold_path": [
+        {
+          "head": "P190",
+          "relation": "R02",
+          "tail": "P094"
+        },
+        {
+          "head": "P094",
+          "relation": "R02",
+          "tail": "P015"
+        },
+        {
+          "head": "P015",
+          "relation": "R03",
+          "tail": "T030"
+        }
+      ]
+    },
+    {
+      "id": "T0273",
+      "question": "论文《基于多任务学习的机器翻译推理框架》的第一作者的导师就职于哪所机构？",
+      "start": "A240",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I009",
+      "gold_answer_name": "中原科技大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A240",
+          "relation": "R05",
+          "tail": "P114"
+        },
+        {
+          "head": "P114",
+          "relation": "R02",
+          "tail": "P009"
+        },
+        {
+          "head": "P009",
+          "relation": "R01",
+          "tail": "I009"
+        }
+      ]
+    },
+    {
+      "id": "T0274",
+      "question": "论文《知识蒸馏在对比学习中的应用》的第一作者的导师就职于哪所机构？",
+      "start": "A154",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I006",
+      "gold_answer_name": "东海理工大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A154",
+          "relation": "R05",
+          "tail": "P059"
+        },
+        {
+          "head": "P059",
+          "relation": "R02",
+          "tail": "P006"
+        },
+        {
+          "head": "P006",
+          "relation": "R01",
+          "tail": "I006"
+        }
+      ]
+    },
+    {
+      "id": "T0275",
+      "question": "陶明健的导师的导师的主研究领域是什么？",
+      "start": "P178",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T008",
+      "gold_answer_name": "机器学习",
+      "gold_path": [
+        {
+          "head": "P178",
+          "relation": "R02",
+          "tail": "P120"
+        },
+        {
+          "head": "P120",
+          "relation": "R02",
+          "tail": "P014"
+        },
+        {
+          "head": "P014",
+          "relation": "R03",
+          "tail": "T008"
+        }
+      ]
+    },
+    {
+      "id": "T0276",
+      "question": "论文《知识蒸馏在对比学习中的应用》的第一作者所在机构位于哪座城市？",
+      "start": "A154",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C019",
+      "gold_answer_name": "昆明",
+      "gold_path": [
+        {
+          "head": "A154",
+          "relation": "R05",
+          "tail": "P059"
+        },
+        {
+          "head": "P059",
+          "relation": "R01",
+          "tail": "I019"
+        },
+        {
+          "head": "I019",
+          "relation": "R09",
+          "tail": "C019"
+        }
+      ]
+    },
+    {
+      "id": "T0277",
+      "question": "范海琪的导师的导师就职于哪所机构？",
+      "start": "P145",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I019",
+      "gold_answer_name": "云栖大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P145",
+          "relation": "R02",
+          "tail": "P023"
+        },
+        {
+          "head": "P023",
+          "relation": "R02",
+          "tail": "P019"
+        },
+        {
+          "head": "P019",
+          "relation": "R01",
+          "tail": "I019"
+        }
+      ]
+    },
+    {
+      "id": "T0278",
+      "question": "贺晓兰的导师的导师就职于哪所机构？",
+      "start": "P162",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I009",
+      "gold_answer_name": "中原科技大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P162",
+          "relation": "R02",
+          "tail": "P065"
+        },
+        {
+          "head": "P065",
+          "relation": "R02",
+          "tail": "P009"
+        },
+        {
+          "head": "P009",
+          "relation": "R01",
+          "tail": "I009"
+        }
+      ]
+    },
+    {
+      "id": "T0279",
+      "question": "萧雨竹的导师的导师就职于哪所机构？",
+      "start": "P146",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I016",
+      "gold_answer_name": "雁回大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P146",
+          "relation": "R02",
+          "tail": "P027"
+        },
+        {
+          "head": "P027",
+          "relation": "R02",
+          "tail": "P016"
+        },
+        {
+          "head": "P016",
+          "relation": "R01",
+          "tail": "I016"
+        }
+      ]
+    },
+    {
+      "id": "T0280",
+      "question": "论文《检索增强在信息检索中的应用》的第一作者所在机构位于哪座城市？",
+      "start": "A213",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C013",
+      "gold_answer_name": "青岛",
+      "gold_path": [
+        {
+          "head": "A213",
+          "relation": "R05",
+          "tail": "P073"
+        },
+        {
+          "head": "P073",
+          "relation": "R01",
+          "tail": "I033"
+        },
+        {
+          "head": "I033",
+          "relation": "R09",
+          "tail": "C013"
+        }
+      ]
+    },
+    {
+      "id": "T0281",
+      "question": "潘建豪的导师所在机构位于哪座城市？",
+      "start": "P122",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C016",
+      "gold_answer_name": "长沙",
+      "gold_path": [
+        {
+          "head": "P122",
+          "relation": "R02",
+          "tail": "P116"
+        },
+        {
+          "head": "P116",
+          "relation": "R01",
+          "tail": "I036"
+        },
+        {
+          "head": "I036",
+          "relation": "R09",
+          "tail": "C016"
+        }
+      ]
+    },
+    {
+      "id": "T0282",
+      "question": "论文《面向目标检测的图对比学习方法研究》的第一作者的导师就职于哪所机构？",
+      "start": "A064",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I019",
+      "gold_answer_name": "云栖大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A064",
+          "relation": "R05",
+          "tail": "P054"
+        },
+        {
+          "head": "P054",
+          "relation": "R02",
+          "tail": "P019"
+        },
+        {
+          "head": "P019",
+          "relation": "R01",
+          "tail": "I019"
+        }
+      ]
+    },
+    {
+      "id": "T0283",
+      "question": "廉思鹏的导师所在机构位于哪座城市？",
+      "start": "P078",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C002",
+      "gold_answer_name": "上海",
+      "gold_path": [
+        {
+          "head": "P078",
+          "relation": "R02",
+          "tail": "P002"
+        },
+        {
+          "head": "P002",
+          "relation": "R01",
+          "tail": "I002"
+        },
+        {
+          "head": "I002",
+          "relation": "R09",
+          "tail": "C002"
+        }
+      ]
+    },
+    {
+      "id": "T0284",
+      "question": "韩佳柏的导师的导师就职于哪所机构？",
+      "start": "P183",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I012",
+      "gold_answer_name": "云麓大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P183",
+          "relation": "R02",
+          "tail": "P028"
+        },
+        {
+          "head": "P028",
+          "relation": "R02",
+          "tail": "P012"
+        },
+        {
+          "head": "P012",
+          "relation": "R01",
+          "tail": "I012"
+        }
+      ]
+    },
+    {
+      "id": "T0285",
+      "question": "论文《面向事件抽取的持续学习方法研究》的第一作者的导师就职于哪所机构？",
+      "start": "A265",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I016",
+      "gold_answer_name": "雁回大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A265",
+          "relation": "R05",
+          "tail": "P197"
+        },
+        {
+          "head": "P197",
+          "relation": "R02",
+          "tail": "P096"
+        },
+        {
+          "head": "P096",
+          "relation": "R01",
+          "tail": "I016"
+        }
+      ]
+    },
+    {
+      "id": "T0286",
+      "question": "蒋静鹏的导师所在机构位于哪座城市？",
+      "start": "P150",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C003",
+      "gold_answer_name": "广州",
+      "gold_path": [
+        {
+          "head": "P150",
+          "relation": "R02",
+          "tail": "P083"
+        },
+        {
+          "head": "P083",
+          "relation": "R01",
+          "tail": "I003"
+        },
+        {
+          "head": "I003",
+          "relation": "R09",
+          "tail": "C003"
+        }
+      ]
+    },
+    {
+      "id": "T0287",
+      "question": "葛诗军的导师所在机构位于哪座城市？",
+      "start": "P148",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C012",
+      "gold_answer_name": "苏州",
+      "gold_path": [
+        {
+          "head": "P148",
+          "relation": "R02",
+          "tail": "P072"
+        },
+        {
+          "head": "P072",
+          "relation": "R01",
+          "tail": "I032"
+        },
+        {
+          "head": "I032",
+          "relation": "R09",
+          "tail": "C012"
+        }
+      ]
+    },
+    {
+      "id": "T0288",
+      "question": "齐静敏的导师的导师的主研究领域是什么？",
+      "start": "P200",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T015",
+      "gold_answer_name": "对话系统",
+      "gold_path": [
+        {
+          "head": "P200",
+          "relation": "R02",
+          "tail": "P034"
+        },
+        {
+          "head": "P034",
+          "relation": "R02",
+          "tail": "P006"
+        },
+        {
+          "head": "P006",
+          "relation": "R03",
+          "tail": "T015"
+        }
+      ]
+    },
+    {
+      "id": "T0289",
+      "question": "魏新伟的导师的导师的主研究领域是什么？",
+      "start": "P188",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T003",
+      "gold_answer_name": "强化学习",
+      "gold_path": [
+        {
+          "head": "P188",
+          "relation": "R02",
+          "tail": "P083"
+        },
+        {
+          "head": "P083",
+          "relation": "R02",
+          "tail": "P001"
+        },
+        {
+          "head": "P001",
+          "relation": "R03",
+          "tail": "T003"
+        }
+      ]
+    },
+    {
+      "id": "T0290",
+      "question": "论文《基于强化学习的知识表示推理框架》的第一作者所在机构位于哪座城市？",
+      "start": "A222",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C015",
+      "gold_answer_name": "厦门",
+      "gold_path": [
+        {
+          "head": "A222",
+          "relation": "R05",
+          "tail": "P175"
+        },
+        {
+          "head": "P175",
+          "relation": "R01",
+          "tail": "I015"
+        },
+        {
+          "head": "I015",
+          "relation": "R09",
+          "tail": "C015"
+        }
+      ]
+    },
+    {
+      "id": "T0291",
+      "question": "论文《融合因果推断的音乐生成模型》的第一作者的导师就职于哪所机构？",
+      "start": "A251",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I015",
+      "gold_answer_name": "雁回大学计算机学院",
+      "gold_path": [
+        {
+          "head": "A251",
+          "relation": "R05",
+          "tail": "P080"
+        },
+        {
+          "head": "P080",
+          "relation": "R02",
+          "tail": "P015"
+        },
+        {
+          "head": "P015",
+          "relation": "R01",
+          "tail": "I015"
+        }
+      ]
+    },
+    {
+      "id": "T0292",
+      "question": "罗春阳的导师的导师就职于哪所机构？",
+      "start": "P138",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I004",
+      "gold_answer_name": "南岭大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P138",
+          "relation": "R02",
+          "tail": "P066"
+        },
+        {
+          "head": "P066",
+          "relation": "R02",
+          "tail": "P004"
+        },
+        {
+          "head": "P004",
+          "relation": "R01",
+          "tail": "I004"
+        }
+      ]
+    },
+    {
+      "id": "T0293",
+      "question": "秦静宁的导师的导师就职于哪所机构？",
+      "start": "P131",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I013",
+      "gold_answer_name": "松江大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P131",
+          "relation": "R02",
+          "tail": "P116"
+        },
+        {
+          "head": "P116",
+          "relation": "R02",
+          "tail": "P013"
+        },
+        {
+          "head": "P013",
+          "relation": "R01",
+          "tail": "I013"
+        }
+      ]
+    },
+    {
+      "id": "T0294",
+      "question": "陶明健的导师的导师就职于哪所机构？",
+      "start": "P178",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I014",
+      "gold_answer_name": "松江大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "P178",
+          "relation": "R02",
+          "tail": "P120"
+        },
+        {
+          "head": "P120",
+          "relation": "R02",
+          "tail": "P014"
+        },
+        {
+          "head": "P014",
+          "relation": "R01",
+          "tail": "I014"
+        }
+      ]
+    },
+    {
+      "id": "T0295",
+      "question": "昌诗健的导师所在机构位于哪座城市？",
+      "start": "P097",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C018",
+      "gold_answer_name": "郑州",
+      "gold_path": [
+        {
+          "head": "P097",
+          "relation": "R02",
+          "tail": "P018"
+        },
+        {
+          "head": "P018",
+          "relation": "R01",
+          "tail": "I018"
+        },
+        {
+          "head": "I018",
+          "relation": "R09",
+          "tail": "C018"
+        }
+      ]
+    },
+    {
+      "id": "T0296",
+      "question": "穆晓鹤的导师所在机构位于哪座城市？",
+      "start": "P133",
+      "hop": 3,
+      "template": "t3_adv_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C001",
+      "gold_answer_name": "北京",
+      "gold_path": [
+        {
+          "head": "P133",
+          "relation": "R02",
+          "tail": "P061"
+        },
+        {
+          "head": "P061",
+          "relation": "R01",
+          "tail": "I021"
+        },
+        {
+          "head": "I021",
+          "relation": "R09",
+          "tail": "C001"
+        }
+      ]
+    },
+    {
+      "id": "T0297",
+      "question": "论文《融合持续学习的事件抽取模型》的第一作者的导师就职于哪所机构？",
+      "start": "A039",
+      "hop": 3,
+      "template": "t3_paper_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I030",
+      "gold_answer_name": "北溟大学人工智能学院",
+      "gold_path": [
+        {
+          "head": "A039",
+          "relation": "R05",
+          "tail": "P172"
+        },
+        {
+          "head": "P172",
+          "relation": "R02",
+          "tail": "P070"
+        },
+        {
+          "head": "P070",
+          "relation": "R01",
+          "tail": "I030"
+        }
+      ]
+    },
+    {
+      "id": "T0298",
+      "question": "王新鸣的导师的导师就职于哪所机构？",
+      "start": "P125",
+      "hop": 3,
+      "template": "t3_adv_adv_inst",
+      "answer_type": "institution",
+      "gold_answer": "I017",
+      "gold_answer_name": "青岚大学计算机学院",
+      "gold_path": [
+        {
+          "head": "P125",
+          "relation": "R02",
+          "tail": "P024"
+        },
+        {
+          "head": "P024",
+          "relation": "R02",
+          "tail": "P017"
+        },
+        {
+          "head": "P017",
+          "relation": "R01",
+          "tail": "I017"
+        }
+      ]
+    },
+    {
+      "id": "T0299",
+      "question": "论文《面向多模态学习的检索增强方法研究》的第一作者所在机构位于哪座城市？",
+      "start": "A294",
+      "hop": 3,
+      "template": "t3_paper_inst_city",
+      "answer_type": "city",
+      "gold_answer": "C013",
+      "gold_answer_name": "青岛",
+      "gold_path": [
+        {
+          "head": "A294",
+          "relation": "R05",
+          "tail": "P153"
+        },
+        {
+          "head": "P153",
+          "relation": "R01",
+          "tail": "I033"
+        },
+        {
+          "head": "I033",
+          "relation": "R09",
+          "tail": "C013"
+        }
+      ]
+    },
+    {
+      "id": "T0300",
+      "question": "许子宁的导师的导师的主研究领域是什么？",
+      "start": "P155",
+      "hop": 3,
+      "template": "t3_adv_adv_topic",
+      "answer_type": "topic",
+      "gold_answer": "T013",
+      "gold_answer_name": "知识表示",
+      "gold_path": [
+        {
+          "head": "P155",
+          "relation": "R02",
+          "tail": "P036"
+        },
+        {
+          "head": "P036",
+          "relation": "R02",
+          "tail": "P016"
+        },
+        {
+          "head": "P016",
+          "relation": "R03",
+          "tail": "T013"
+        }
+      ]
+    }
+  ]
+}

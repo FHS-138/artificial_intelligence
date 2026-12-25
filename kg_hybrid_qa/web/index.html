@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KG-HybridQA · 知识图谱多跳推理</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">KG</div>
+      <div>
+        <h1>KG-HybridQA</h1>
+        <p>知识图谱多跳推理演示系统</p>
+      </div>
+    </div>
+    <nav class="tabs">
+      <button class="tab active" data-tab="qa">智能问答</button>
+      <button class="tab" data-tab="graph">图谱浏览</button>
+      <button class="tab" data-tab="about">系统说明</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-qa" class="tab-panel active">
+      <div class="layout">
+        <aside class="sidebar">
+          <div class="card">
+            <div class="card-title">输入问题</div>
+            <textarea id="question" rows="4" placeholder="例如：康夏轩的导师就职于哪所机构？"></textarea>
+            <div class="chips" id="examples"></div>
+            <div class="form-row">
+              <label for="method">推理方法</label>
+              <select id="method">
+                <option value="hybrid">混合框架（A*/MCTS + GA + 校准）</option>
+                <option value="astar">A* 搜索</option>
+                <option value="mcts">MCTS</option>
+                <option value="bfs">BFS</option>
+                <option value="rag">RAG 检索基线</option>
+              </select>
+            </div>
+            <div class="options">
+              <label><input type="checkbox" id="use_semantic" checked><span>语义引导</span></label>
+              <label><input type="checkbox" id="use_ga" checked><span>遗传算法</span></label>
+              <label><input type="checkbox" id="use_calibration" checked><span>小样本校准</span></label>
+              <label><input type="checkbox" id="use_contrastive" checked><span>对比检索</span></label>
+              <label><input type="checkbox" id="use_verification" checked><span>证据校验</span></label>
+            </div>
+            <div class="actions">
+              <button id="run" class="primary">开始推理</button>
+              <button id="random" class="ghost">随机题目</button>
+              <button id="compare" class="ghost">对比实验</button>
+            </div>
+          </div>
+
+          <div class="card stats-card">
+            <div class="card-title">图谱概览</div>
+            <div id="dataset-stats" class="stat-grid"></div>
+            <div class="note" id="calibrator-note"></div>
+          </div>
+        </aside>
+
+        <section class="content">
+          <div id="empty" class="empty-state">
+            <div class="empty-icon">?</div>
+            <h2>从一个多跳问题开始</h2>
+            <p>系统会在知识图谱上搜索推理路径，并给出可追溯的证据。</p>
+            <p class="hint">点击左侧“随机题目”或直接输入问题。</p>
+          </div>
+
+          <div id="result" class="hidden">
+            <div class="card answer-card">
+              <div class="answer-top">
+                <span class="badge method-badge" id="result-method"></span>
+                <span class="badge confidence-badge" id="result-confidence"></span>
+              </div>
+              <div class="answer-label">答案</div>
+              <div class="answer-text" id="result-answer"></div>
+              <div class="answer-sub" id="result-sub"></div>
+              <div class="confidence-track"><div class="confidence-fill" id="confidence-fill"></div></div>
+              <div class="meta-row" id="result-meta"></div>
+              <div class="reference hidden" id="reference"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-title">推理路径</div>
+              <div id="path" class="path"></div>
+              <div class="explanation" id="explanation"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-title">检索证据</div>
+              <div id="evidence"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-title">搜索过程</div>
+              <div class="stat-grid" id="search-stats"></div>
+              <div class="sub-title">候选路径</div>
+              <div id="top-candidates" class="candidate-list"></div>
+            </div>
+          </div>
+
+          <div id="compare-result" class="hidden">
+            <div class="card">
+              <div class="card-title">多方法对比 <span class="muted" id="compare-question"></span></div>
+              <div class="table-wrap">
+                <table id="compare-table"></table>
+              </div>
+              <div class="note">同一问题下各方法的输出对比，用于观察准确率、置信度与搜索规模之间的差别。</div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="tab-graph" class="tab-panel">
+      <div class="card">
+        <div class="card-title">实体检索</div>
+        <div class="search-row">
+          <input id="entity-search" placeholder="输入实体名，如：张春竹、雁回大学">
+          <button id="entity-search-btn" class="primary">搜索</button>
+          <button id="entity-random" class="ghost">随机实体</button>
+        </div>
+        <div id="entity-results" class="entity-results"></div>
+        <div id="entity-detail"></div>
+      </div>
+    </section>
+
+    <section id="tab-about" class="tab-panel">
+      <div class="card about">
+        <h2>关于 KG-HybridQA</h2>
+        <p>本系统是《人工智能》课程期末项目，围绕“知识图谱多跳推理”构建了一个可运行的前后端系统。
+          系统以知识图谱为结构化知识基础，将 A*、MCTS 与遗传算法放在同一个候选生成流程中，并用小样本路径特征校准与证据校验来提升排序质量与输出可靠性。</p>
+        <h3>处理流程</h3>
+        <ol>
+          <li>问题理解：实体链接、跳数估计、答案类型识别与关系线索抽取。</li>
+          <li>语义引导：为当前实体的候选关系给出语义先验分布，作为搜索启发与遗传算法适应度的一部分。</li>
+          <li>混合搜索：A* 与 MCTS 生成候选路径，遗传算法在关系序列层面重组候选。</li>
+          <li>小样本校准：用开发集路径特征训练逻辑回归，对候选路径重排并给出校准置信度。</li>
+          <li>证据校验：在检索语料中定位支持或反驳证据，拒绝与图谱不一致的叙述。</li>
+        </ol>
+        <h3>数据说明</h3>
+        <p>系统使用的学术知识图谱由程序合成，包含 660 个实体、11 种关系与 3,319 条三元组，人物、机构和论文题目均不对应真实世界事实。
+          课程环境的语义引导模块使用轻量字符 n-gram 语义先验替代在线大模型，接口与真实大模型一致；因此本系统主要用于验证混合搜索、校准与证据校验机制，而不是评测某个具体大模型的能力。</p>
+        <h3>快捷入口</h3>
+        <p class="note">完整源码、实验脚本与说明文档见项目仓库；运行 <code>python app.py</code> 即可启动本页面。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>KG-HybridQA · 人工智能课程项目</span>
+    <span>数据为程序合成，仅用于算法演示</span>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

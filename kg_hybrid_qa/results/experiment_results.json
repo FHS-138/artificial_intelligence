@@ -1,0 +1,631 @@
+{
+  "dataset": {
+    "kg": {
+      "n_entities": 660,
+      "n_relations": 11,
+      "n_triples": 3319,
+      "entity_types": {
+        "person": 200,
+        "institution": 40,
+        "city": 20,
+        "topic": 80,
+        "venue": 20,
+        "paper": 300
+      },
+      "relation_counts": {
+        "R09": 40,
+        "R01": 200,
+        "R11": 56,
+        "R02": 180,
+        "R03": 200,
+        "R04": 395,
+        "R05": 300,
+        "R06": 439,
+        "R07": 300,
+        "R08": 600,
+        "R10": 609
+      },
+      "avg_out_degree": 5.03,
+      "max_out_degree": 10
+    },
+    "n_dev": 150,
+    "n_test": 300,
+    "test_by_hop": {
+      "1": 100,
+      "2": 100,
+      "3": 100
+    },
+    "corpus_clean": 3319,
+    "corpus_noisy": 655
+  },
+  "config": {
+    "baseline": {
+      "astar_budget": 120,
+      "mcts_simulations": 80,
+      "ga_population": 16,
+      "ga_generations": 10,
+      "max_candidates": 50,
+      "fallback_bfs_budget": 1500,
+      "rag_beam_width": 3,
+      "rag_top_k": 6
+    },
+    "full": {
+      "astar_budget": 40,
+      "mcts_simulations": 40,
+      "ga_population": 12,
+      "ga_generations": 6,
+      "max_candidates": 50,
+      "fallback_bfs_budget": 1500,
+      "rag_beam_width": 3,
+      "rag_top_k": 6
+    },
+    "noise_ratio": 0.2,
+    "calibrator": {
+      "full": {
+        "weights": {
+          "semantic_mean": 0.5961,
+          "semantic_min": 0.4944,
+          "avg_conf": 0.4485,
+          "conf_min": 0.6104,
+          "length_norm": 0.0168,
+          "start_degree_norm": 0.1532,
+          "avg_degree_norm": 0.0361,
+          "terminal_degree_norm": 0.1004,
+          "type_match": 0.4689,
+          "relation_rarity": 0.6266,
+          "evidence_mean": 0.1161,
+          "contrastive": 0.5179
+        },
+        "bias": -0.5789
+      },
+      "no_semantic": {
+        "weights": {
+          "semantic_mean": 0.2127,
+          "semantic_min": 0.0907,
+          "avg_conf": 0.5924,
+          "conf_min": 0.768,
+          "length_norm": -0.0478,
+          "start_degree_norm": 0.0597,
+          "avg_degree_norm": -0.0514,
+          "terminal_degree_norm": 0.1775,
+          "type_match": 0.223,
+          "relation_rarity": 0.7741,
+          "evidence_mean": 0.2237,
+          "contrastive": 0.6859
+        },
+        "bias": -0.6562
+      },
+      "no_ga": {
+        "weights": {
+          "semantic_mean": 0.6265,
+          "semantic_min": 0.525,
+          "avg_conf": 0.4565,
+          "conf_min": 0.6273,
+          "length_norm": 0.0113,
+          "start_degree_norm": 0.1683,
+          "avg_degree_norm": 0.0024,
+          "terminal_degree_norm": 0.0969,
+          "type_match": 0.0,
+          "relation_rarity": 0.645,
+          "evidence_mean": 0.0857,
+          "contrastive": 0.5117
+        },
+        "bias": -0.5671
+      },
+      "no_contrastive": {
+        "weights": {
+          "semantic_mean": 0.647,
+          "semantic_min": 0.5567,
+          "avg_conf": 0.4905,
+          "conf_min": 0.6362,
+          "length_norm": 0.0286,
+          "start_degree_norm": 0.1471,
+          "avg_degree_norm": 0.0794,
+          "terminal_degree_norm": 0.1002,
+          "type_match": 0.4701,
+          "relation_rarity": 0.7139,
+          "evidence_mean": 0.1404,
+          "contrastive": 0.1404
+        },
+        "bias": -0.5457
+      }
+    },
+    "scaler": {
+      "full": {
+        "a": 2.1114,
+        "b": 1.2835
+      },
+      "no_semantic": {
+        "a": 2.1115,
+        "b": 1.297
+      },
+      "no_ga": {
+        "a": 2.1129,
+        "b": 1.2756
+      },
+      "no_contrastive": {
+        "a": 2.1052,
+        "b": 1.3044
+      }
+    }
+  },
+  "main": {
+    "BFS": {
+      "name": "BFS",
+      "n": 300,
+      "hits1": 0.8733,
+      "path_f1": 0.8767,
+      "avg_nodes": 53.88,
+      "avg_expanded": 66.73,
+      "ece": 0.357,
+      "avg_confidence": 0.5163,
+      "invalid_evidence_rate": 0.0,
+      "no_answer_rate": 0.0,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 14.41,
+      "by_hop": {
+        "1": 0.99,
+        "2": 0.9,
+        "3": 0.73
+      }
+    },
+    "A*": {
+      "name": "A*",
+      "n": 300,
+      "hits1": 0.8767,
+      "path_f1": 0.88,
+      "avg_nodes": 47.12,
+      "avg_expanded": 52.64,
+      "ece": 0.3604,
+      "avg_confidence": 0.5163,
+      "invalid_evidence_rate": 0.0,
+      "no_answer_rate": 0.0,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 2.86,
+      "by_hop": {
+        "1": 0.99,
+        "2": 0.9,
+        "3": 0.74
+      }
+    },
+    "MCTS": {
+      "name": "MCTS",
+      "n": 300,
+      "hits1": 0.7267,
+      "path_f1": 0.7239,
+      "avg_nodes": 26.56,
+      "avg_expanded": 22.5,
+      "ece": 0.2537,
+      "avg_confidence": 0.5095,
+      "invalid_evidence_rate": 0.0,
+      "no_answer_rate": 0.0067,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 1.91,
+      "by_hop": {
+        "1": 0.99,
+        "2": 0.76,
+        "3": 0.43
+      }
+    },
+    "A*+语义": {
+      "name": "A*+语义",
+      "n": 300,
+      "hits1": 1.0,
+      "path_f1": 1.0,
+      "avg_nodes": 52.79,
+      "avg_expanded": 52.64,
+      "ece": 0.268,
+      "avg_confidence": 0.732,
+      "invalid_evidence_rate": 0.0,
+      "no_answer_rate": 0.0,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 3.15,
+      "by_hop": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0
+      }
+    },
+    "MCTS+语义": {
+      "name": "MCTS+语义",
+      "n": 300,
+      "hits1": 0.9967,
+      "path_f1": 0.9967,
+      "avg_nodes": 22.13,
+      "avg_expanded": 18.85,
+      "ece": 0.2679,
+      "avg_confidence": 0.7318,
+      "invalid_evidence_rate": 0.0,
+      "no_answer_rate": 0.0,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 1.97,
+      "by_hop": {
+        "1": 1.0,
+        "2": 0.99,
+        "3": 1.0
+      }
+    },
+    "RAG": {
+      "name": "RAG",
+      "n": 300,
+      "hits1": 0.9033,
+      "path_f1": 0.9067,
+      "avg_nodes": 16.72,
+      "avg_expanded": 16.17,
+      "ece": 0.4494,
+      "avg_confidence": 0.4591,
+      "invalid_evidence_rate": 0.0,
+      "no_answer_rate": 0.0267,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 0.48,
+      "by_hop": {
+        "1": 1.0,
+        "2": 0.75,
+        "3": 0.96
+      }
+    },
+    "Hybrid": {
+      "name": "Hybrid",
+      "n": 300,
+      "hits1": 1.0,
+      "path_f1": 1.0,
+      "avg_nodes": 39.95,
+      "avg_expanded": 44.25,
+      "ece": 0.0418,
+      "avg_confidence": 0.9582,
+      "invalid_evidence_rate": 0.0,
+      "no_answer_rate": 0.0,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 16.38,
+      "by_hop": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0
+      }
+    }
+  },
+  "ablation": {
+    "w/o semantic": {
+      "name": "w/o semantic",
+      "n": 300,
+      "hits1": 0.9967,
+      "path_f1": 0.9967,
+      "avg_nodes": 36.32,
+      "avg_expanded": 45.4,
+      "ece": 0.0455,
+      "avg_confidence": 0.9571,
+      "invalid_evidence_rate": 0.0,
+      "no_answer_rate": 0.0,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 16.14,
+      "by_hop": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 0.99
+      }
+    },
+    "w/o GA": {
+      "name": "w/o GA",
+      "n": 300,
+      "hits1": 1.0,
+      "path_f1": 1.0,
+      "avg_nodes": 39.84,
+      "avg_expanded": 44.25,
+      "ece": 0.0415,
+      "avg_confidence": 0.9585,
+      "invalid_evidence_rate": 0.0,
+      "no_answer_rate": 0.0,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 2.86,
+      "by_hop": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0
+      }
+    },
+    "w/o calibration": {
+      "name": "w/o calibration",
+      "n": 300,
+      "hits1": 0.9233,
+      "path_f1": 0.9356,
+      "avg_nodes": 39.94,
+      "avg_expanded": 44.25,
+      "ece": 0.1829,
+      "avg_confidence": 0.7405,
+      "invalid_evidence_rate": 0.0,
+      "no_answer_rate": 0.0,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 15.81,
+      "by_hop": {
+        "1": 1.0,
+        "2": 0.88,
+        "3": 0.89
+      }
+    },
+    "w/o contrastive": {
+      "name": "w/o contrastive",
+      "n": 300,
+      "hits1": 0.9967,
+      "path_f1": 0.9967,
+      "avg_nodes": 39.96,
+      "avg_expanded": 44.25,
+      "ece": 0.0391,
+      "avg_confidence": 0.9575,
+      "invalid_evidence_rate": 0.0,
+      "no_answer_rate": 0.0,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 16.08,
+      "by_hop": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 0.99
+      }
+    }
+  },
+  "noise": {
+    "RAG (噪声证据)": {
+      "name": "RAG (噪声证据)",
+      "n": 300,
+      "hits1": 0.7033,
+      "path_f1": 0.7422,
+      "avg_nodes": 17.27,
+      "avg_expanded": 16.82,
+      "ece": 0.2537,
+      "avg_confidence": 0.4548,
+      "invalid_evidence_rate": 0.19,
+      "no_answer_rate": 0.0433,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 13.61,
+      "by_hop": {
+        "1": 0.9,
+        "2": 0.54,
+        "3": 0.67
+      }
+    },
+    "Hybrid (无校验)": {
+      "name": "Hybrid (无校验)",
+      "n": 300,
+      "hits1": 0.99,
+      "path_f1": 0.99,
+      "avg_nodes": 39.95,
+      "avg_expanded": 44.25,
+      "ece": 0.0456,
+      "avg_confidence": 0.9534,
+      "invalid_evidence_rate": 0.1067,
+      "no_answer_rate": 0.0,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 30.26,
+      "by_hop": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 0.97
+      }
+    },
+    "Hybrid (有校验)": {
+      "name": "Hybrid (有校验)",
+      "n": 300,
+      "hits1": 0.99,
+      "path_f1": 0.99,
+      "avg_nodes": 39.95,
+      "avg_expanded": 44.25,
+      "ece": 0.0456,
+      "avg_confidence": 0.9534,
+      "invalid_evidence_rate": 0.0,
+      "no_answer_rate": 0.0,
+      "link_fallback_rate": 0.0,
+      "avg_latency_ms": 17.25,
+      "by_hop": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 0.97
+      }
+    }
+  },
+  "examples": [
+    {
+      "type": "correct",
+      "question": "论文《融合多任务学习的链接预测模型》的第一作者的导师就职于哪所机构？",
+      "gold": "雁回大学人工智能学院",
+      "predicted": "雁回大学人工智能学院",
+      "confidence": 0.9382,
+      "path": [
+        {
+          "head": "A178",
+          "head_name": "融合多任务学习的链接预测模型",
+          "relation": "R05",
+          "relation_name": "第一作者",
+          "tail": "P079",
+          "tail_name": "张春竹",
+          "weight": 0.91
+        },
+        {
+          "head": "P079",
+          "head_name": "张春竹",
+          "relation": "R02",
+          "relation_name": "导师",
+          "tail": "P016",
+          "tail_name": "余夏杰",
+          "weight": 0.97
+        },
+        {
+          "head": "P016",
+          "head_name": "余夏杰",
+          "relation": "R01",
+          "relation_name": "就职于",
+          "tail": "I016",
+          "tail_name": "雁回大学人工智能学院",
+          "weight": 0.87
+        }
+      ],
+      "evidence": [
+        {
+          "text": "融合多任务学习的链接预测模型的第一作者是张春竹。",
+          "head_name": "融合多任务学习的链接预测模型",
+          "relation_name": "第一作者",
+          "tail_name": "张春竹",
+          "score": 0.7836,
+          "valid": true,
+          "source": "clean"
+        },
+        {
+          "text": "张春竹的导师是余夏杰。",
+          "head_name": "张春竹",
+          "relation_name": "导师",
+          "tail_name": "余夏杰",
+          "score": 0.118,
+          "valid": true,
+          "source": "clean"
+        },
+        {
+          "text": "余夏杰的就职于是雁回大学人工智能学院。",
+          "head_name": "余夏杰",
+          "relation_name": "就职于",
+          "tail_name": "雁回大学人工智能学院",
+          "score": 0.0972,
+          "valid": true,
+          "source": "clean"
+        }
+      ],
+      "top_candidates": [
+        {
+          "answer": "雁回大学人工智能学院",
+          "confidence": 0.6801,
+          "raw": 0.5753,
+          "relations": [
+            "第一作者",
+            "导师",
+            "就职于"
+          ]
+        },
+        {
+          "answer": "西洲大学计算机学院",
+          "confidence": 0.5226,
+          "raw": 0.5071,
+          "relations": [
+            "第一作者",
+            "导师",
+            "曾就职于"
+          ]
+        },
+        {
+          "answer": "沧浪大学计算机学院",
+          "confidence": 0.2215,
+          "raw": 0.5137,
+          "relations": [
+            "第一作者",
+            "合作者",
+            "就职于"
+          ]
+        },
+        {
+          "answer": "西江大学人工智能学院",
+          "confidence": 0.197,
+          "raw": 0.5171,
+          "relations": [
+            "作者",
+            "导师",
+            "就职于"
+          ]
+        },
+        {
+          "answer": "沧浪大学人工智能学院",
+          "confidence": 0.1905,
+          "raw": 0.5076,
+          "relations": [
+            "第一作者",
+            "合作者",
+            "就职于"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "failure_without_semantic",
+      "question": "论文《基于自监督学习的机器学习推理框架》的第一作者的导师就职于哪所机构？",
+      "gold": "望江大学人工智能学院",
+      "predicted": "中原科技大学计算机学院",
+      "confidence": 0.8851,
+      "path": [
+        {
+          "head": "A136",
+          "head_name": "基于自监督学习的机器学习推理框架",
+          "relation": "R06",
+          "relation_name": "作者",
+          "tail": "P026",
+          "tail_name": "冯可安",
+          "weight": 0.91
+        },
+        {
+          "head": "P026",
+          "head_name": "冯可安",
+          "relation": "R02",
+          "relation_name": "导师",
+          "tail": "P009",
+          "tail_name": "云雨然",
+          "weight": 0.98
+        },
+        {
+          "head": "P009",
+          "head_name": "云雨然",
+          "relation": "R01",
+          "relation_name": "就职于",
+          "tail": "I009",
+          "tail_name": "中原科技大学计算机学院",
+          "weight": 0.92
+        }
+      ],
+      "top_candidates": [
+        {
+          "answer": "中原科技大学计算机学院",
+          "confidence": 0.3527,
+          "raw": 0.449,
+          "relations": [
+            "作者",
+            "导师",
+            "就职于"
+          ]
+        },
+        {
+          "answer": "青岚大学人工智能学院",
+          "confidence": 0.0576,
+          "raw": 0.4207,
+          "relations": [
+            "作者",
+            "合作者",
+            "就职于"
+          ]
+        },
+        {
+          "answer": "星海理工大学人工智能学院",
+          "confidence": 0.0399,
+          "raw": 0.4134,
+          "relations": [
+            "作者",
+            "合作者",
+            "曾就职于"
+          ]
+        },
+        {
+          "answer": "东篱大学人工智能学院",
+          "confidence": 0.012,
+          "raw": 0.4031,
+          "relations": [
+            "作者",
+            "合作者",
+            "曾就职于"
+          ]
+        },
+        {
+          "answer": "南岭大学计算机学院",
+          "confidence": 0.0106,
+          "raw": 0.4064,
+          "relations": [
+            "作者",
+            "合作者",
+            "就职于"
+          ]
+        }
+      ]
+    }
+  ]
+}
